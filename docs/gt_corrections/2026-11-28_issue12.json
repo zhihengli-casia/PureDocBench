@@ -1,0 +1,453 @@
+{
+  "schema_version": "puredocbench-annotation-correction-patch-v1",
+  "base_annotation_version": "puredocbench-review-v1",
+  "base_gt_revision": "2026-10-07",
+  "base_gt_archive_sha256": "4340c7120be012fe324ce13832c92869dd5eae7d384c473d335a7bed934ab534",
+  "exported_at": "2026-11-20T12:39:54.452Z",
+  "source": "review",
+  "contributor": {
+    "name": "yucheng-du",
+    "contact": ""
+  },
+  "summary": {
+    "case_count": 3,
+    "bbox_update_count": 8,
+    "annotation_flag_count": 0,
+    "case_note_count": 0,
+    "added_annotations": 0,
+    "removed_annotations": 0
+  },
+  "cases": [
+    {
+      "case_id": "02_education/04_school_notice/school_notice_002_联合通知_课程调整交换综合测评",
+      "category": "02_education",
+      "subcategory": "04_school_notice",
+      "width": 2481,
+      "height": 5200,
+      "changes": [
+        {
+          "op": "update_bbox",
+          "anno_id": 10,
+          "index": 10,
+          "type": "title",
+          "text_preview": "（二）重修与课程替代",
+          "old_bbox": [
+            674,
+            425,
+            1807,
+            461
+          ],
+          "new_bbox": [
+            174,
+            992,
+            495,
+            1047
+          ],
+          "old_poly": [
+            674,
+            425,
+            1807,
+            425,
+            1807,
+            461,
+            674,
+            461
+          ],
+          "new_poly": [
+            174,
+            992,
+            495,
+            992,
+            495,
+            1047,
+            174,
+            1047
+          ],
+          "status": "",
+          "note": "The subsection heading （二）重修与课程替代 is between the add/drop paragraph and the retake paragraph. The old box is on the English subtitle near the top."
+        },
+        {
+          "op": "update_bbox",
+          "anno_id": 14,
+          "index": 14,
+          "type": "title",
+          "text_preview": "二、国际交换项目申请",
+          "old_bbox": [
+            125,
+            523,
+            2356,
+            526
+          ],
+          "new_bbox": [
+            122,
+            1354,
+            507,
+            1414
+          ],
+          "old_poly": [
+            125,
+            523,
+            2356,
+            523,
+            2356,
+            526,
+            125,
+            526
+          ],
+          "new_poly": [
+            122,
+            1354,
+            507,
+            1354,
+            507,
+            1414,
+            122,
+            1414
+          ],
+          "status": "",
+          "note": "The section heading 二、国际交换项目申请 is immediately above the Fall 2026 exchange paragraph. The old box is a three-pixel-high strip above the salutation near the top."
+        }
+      ]
+    },
+    {
+      "case_id": "05_finance/04_tax_document/tax_document_007",
+      "category": "05_finance",
+      "subcategory": "04_tax_document",
+      "width": 3600,
+      "height": 4107,
+      "changes": [
+        {
+          "op": "update_bbox",
+          "anno_id": 17,
+          "index": 17,
+          "type": "text_block",
+          "text_preview": "2025",
+          "old_bbox": [
+            1670,
+            1603,
+            1855,
+            1696
+          ],
+          "new_bbox": [
+            1670,
+            3763,
+            1855,
+            3856
+          ],
+          "old_poly": [
+            1670,
+            1603,
+            1855,
+            1603,
+            1855,
+            1696,
+            1670,
+            1696
+          ],
+          "new_poly": [
+            1670,
+            3763,
+            1855,
+            3763,
+            1855,
+            3856,
+            1670,
+            3856
+          ],
+          "status": "",
+          "note": "The second 2025 belongs below the lower W-2 (Copy 2). Its box duplicates annotation 3 in the upper Copy B. Both years have matching ink extents after a 2160-pixel vertical translation."
+        }
+      ]
+    },
+    {
+      "case_id": "05_finance/10_credit_report/credit_report_005",
+      "category": "05_finance",
+      "subcategory": "10_credit_report",
+      "width": 3600,
+      "height": 3360,
+      "changes": [
+        {
+          "op": "update_bbox",
+          "anno_id": 82,
+          "index": 82,
+          "type": "text_block",
+          "text_preview": "Status: Current",
+          "old_bbox": [
+            2353,
+            2202,
+            2483,
+            2238
+          ],
+          "new_bbox": [
+            893,
+            2234,
+            1063,
+            2259
+          ],
+          "old_poly": [
+            2353,
+            2202,
+            2483,
+            2202,
+            2483,
+            2238,
+            2353,
+            2238
+          ],
+          "new_poly": [
+            893,
+            2234,
+            1063,
+            2234,
+            1063,
+            2259,
+            893,
+            2259
+          ],
+          "status": "",
+          "note": "Status: Current belongs to CREDITOR 1, below its $4.2B exposure. The old box is under CREDITOR 4."
+        },
+        {
+          "op": "update_bbox",
+          "anno_id": 83,
+          "index": 83,
+          "type": "text_block",
+          "text_preview": "PERFORMING",
+          "old_bbox": [
+            858,
+            1874,
+            958,
+            1904
+          ],
+          "new_bbox": [
+            919,
+            2263,
+            1037,
+            2291
+          ],
+          "old_poly": [
+            858,
+            1874,
+            958,
+            1874,
+            958,
+            1904,
+            858,
+            1904
+          ],
+          "new_poly": [
+            919,
+            2263,
+            1037,
+            2263,
+            1037,
+            2291,
+            919,
+            2291
+          ],
+          "status": "",
+          "note": "PERFORMING belongs to CREDITOR 1 immediately below its status. The old box is on the separate mixed-case Performing arrow label above the creditor row."
+        },
+        {
+          "op": "update_bbox",
+          "anno_id": 87,
+          "index": 87,
+          "type": "text_block",
+          "text_preview": "Status: Current",
+          "old_bbox": [
+            913,
+            2228,
+            1043,
+            2264
+          ],
+          "new_bbox": [
+            1373,
+            2237,
+            1543,
+            2262
+          ],
+          "old_poly": [
+            913,
+            2228,
+            1043,
+            2228,
+            1043,
+            2264,
+            913,
+            2264
+          ],
+          "new_poly": [
+            1373,
+            2237,
+            1543,
+            2237,
+            1543,
+            2262,
+            1373,
+            2262
+          ],
+          "status": "",
+          "note": "Status: Current belongs to CREDITOR 2, below its $3.8B exposure. The old box is under CREDITOR 1."
+        },
+        {
+          "op": "update_bbox",
+          "anno_id": 88,
+          "index": 88,
+          "type": "text_block",
+          "text_preview": "PERFORMING",
+          "old_bbox": [
+            2359,
+            2234,
+            2476,
+            2266
+          ],
+          "new_bbox": [
+            1399,
+            2266,
+            1517,
+            2294
+          ],
+          "old_poly": [
+            2359,
+            2234,
+            2476,
+            2234,
+            2476,
+            2266,
+            2359,
+            2266
+          ],
+          "new_poly": [
+            1399,
+            2266,
+            1517,
+            2266,
+            1517,
+            2294,
+            1399,
+            2294
+          ],
+          "status": "",
+          "note": "PERFORMING belongs to CREDITOR 2 immediately below its status. The old box is on the badge of CREDITOR 4."
+        },
+        {
+          "op": "update_bbox",
+          "anno_id": 99,
+          "index": 99,
+          "type": "text_block",
+          "text_preview": "Status: Current",
+          "old_bbox": [
+            1393,
+            2232,
+            1523,
+            2268
+          ],
+          "new_bbox": [
+            2333,
+            2207,
+            2503,
+            2232
+          ],
+          "old_poly": [
+            1393,
+            2232,
+            1523,
+            2232,
+            1523,
+            2268,
+            1393,
+            2268
+          ],
+          "new_poly": [
+            2333,
+            2207,
+            2503,
+            2207,
+            2503,
+            2232,
+            2333,
+            2232
+          ],
+          "status": "",
+          "note": "Status: Current belongs to CREDITOR 4, below its $2.8B exposure. The old box is under CREDITOR 2."
+        }
+      ]
+    }
+  ],
+  "submission": {
+    "github_repo": "https://github.com/zhihengli-casia/PureDocBench",
+    "instruction": "Submit this JSON as a GitHub issue or pull request attachment. Maintainers will validate the correction against the HTML and clean image before the next PureDocBench release."
+  },
+  "source_issue": "https://github.com/zhihengli-casia/PureDocBench/issues/12",
+  "applied_gt_revision": "2026-11-28",
+  "verification": {
+    "source_dataset_revision": "4665b40a3333f7643bad7c8675a9062b482511ad",
+    "source_archive_parts": "pdb_full.tar.part-000 through pdb_full.tar.part-009",
+    "scope": "Original clean PNGs establish coordinates; original HTML establishes element identity and repeated-text ownership. All eight proposed boxes accepted unchanged.",
+    "cases": [
+      {
+        "case_id": "02_education/04_school_notice/school_notice_002_联合通知_课程调整交换综合测评",
+        "sources": [
+          {
+            "archive_member": "puredocbench-v1.0/html/02_education/04_school_notice/school_notice_002_联合通知_课程调整交换综合测评.html",
+            "size": 26651,
+            "sha256": "3544d02a3327e29b751397b265ec14f4a6727f3f555e3a78d9fe1cd8b81e746f"
+          },
+          {
+            "archive_member": "puredocbench-v1.0/images/clean/02_education/04_school_notice/school_notice_002_联合通知_课程调整交换综合测评.png",
+            "size": 7612228,
+            "sha256": "0ba59fbdfb6ec5ddd0c461b8a371f4a433968b9c86661fabd6653207a030dfea"
+          }
+        ],
+        "html_lines": [
+          134,
+          140
+        ],
+        "result": "Accepted all proposed boxes after original PNG visual inspection and HTML element/context verification. Target text is enclosed with padding and neighboring text is excluded."
+      },
+      {
+        "case_id": "05_finance/04_tax_document/tax_document_007",
+        "sources": [
+          {
+            "archive_member": "puredocbench-v1.0/html/05_finance/04_tax_document/tax_document_007.html",
+            "size": 18682,
+            "sha256": "1ec60df21873cc03f3cc5e4cf1dfe74befc30c5e196ea349c78d2d0e23d5ed34"
+          },
+          {
+            "archive_member": "puredocbench-v1.0/images/clean/05_finance/04_tax_document/tax_document_007.png",
+            "size": 642521,
+            "sha256": "121e620d2a3baf60436282e863e6680a1d4c0d29419d2e016d0f0d292cab6499"
+          }
+        ],
+        "html_lines": [
+          348,
+          521
+        ],
+        "result": "Accepted all proposed boxes after original PNG visual inspection and HTML element/context verification. Target text is enclosed with padding and neighboring text is excluded."
+      },
+      {
+        "case_id": "05_finance/10_credit_report/credit_report_005",
+        "sources": [
+          {
+            "archive_member": "puredocbench-v1.0/html/05_finance/10_credit_report/credit_report_005.html",
+            "size": 18833,
+            "sha256": "a3c3175fe7f48cde6eda8eba70829ff011f96c35ef3b666c3a7fa1e18742f817"
+          },
+          {
+            "archive_member": "puredocbench-v1.0/images/clean/05_finance/10_credit_report/credit_report_005.png",
+            "size": 1492328,
+            "sha256": "c30f0192077b22886f9b18c4d4a9f41adf07206d928696e423bf9a1b3d960b79"
+          }
+        ],
+        "html_lines": [
+          265,
+          266,
+          275,
+          276,
+          297
+        ],
+        "result": "Accepted all proposed boxes after original PNG visual inspection and HTML element/context verification. Target text is enclosed with padding and neighboring text is excluded."
+      }
+    ]
+  }
+}

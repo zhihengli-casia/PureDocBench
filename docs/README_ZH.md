@@ -21,6 +21,7 @@ PureDocBench 评测文本、公式、表格和阅读顺序。文档图像由 HTM
 
 ## 更新
 
+- **2026-11-28**：发布 [GT 2026-11-28](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/gt/README.md) 并同步审查网页。对照原始 PNG 与 HTML，修正 [Issue #12](https://github.com/zhihengli-casia/PureDocBench/issues/12) 报告的 **3 页、8 个标注框**。[新旧坐标与来源核验记录](gt_corrections/2026-11-28_issue12.json)。
 - **2026-10-27**：用 [DocLayoutV3 重算结果] 更新主榜 **PaddleOCR-VL-1.6** 条目(../results/README.md#doclayoutv3-rescore)，使用 HF `2026-10-07` GT，对 4,425 份预测得到 **72.65 / 67.01 / 61.96**，Avg₃ **67.21**。提供三轨组件指标、十领域明细、GT／评测器版本及核验记录；该结果对应 PP-DocLayoutV3 版面分析 + PaddleOCR-VL-1.6 识别流程，权重 revision 和生成参数待补充。
 - **2026-09-26**：更新为 **58 个模型**的三轨结果与四项组件指标，提供 53 个模型的十领域结果；同步新版概览、数据构造、模型比较、组件分析和七个错误案例图。[结果文件](../results/) · [交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)。
 - **2026-09-21**：收录 WeVisDoc 作者提交的结果，原始文件保留在[社区结果归档](../data/README.md)。

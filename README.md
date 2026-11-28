@@ -28,6 +28,7 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Updates
 
+- **2026-11-28**: Released [GT 2026-11-28](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/gt/README.md) and refreshed the review app with **eight source-verified bounding-box corrections across three pages**, reported in [Issue #12](https://github.com/zhihengli-casia/PureDocBench/issues/12). [Before/after coordinates and source verification](docs/gt_corrections/2026-11-28_issue12.json).
 - **2026-10-27**: Updated the main **PaddleOCR-VL-1.6** row with a [DocLayoutV3 pipeline rescore](results/README.md#doclayoutv3-rescore) of 4,425 supplied predictions using HF GT `2026-10-07`: **72.65 / 67.01 / 61.96**, Avg₃ **67.21**. Track components, ten-domain results, exact GT/evaluator revisions and verification records are available. The prediction provider confirmed PP-DocLayoutV3 layout analysis with PaddleOCR-VL-1.6 recognition.
 - **2026-09-26**: Updated the current benchmark results to **58 models**, with all four component metrics and per-domain results for 53 models. Refreshed the overview, construction, model comparison, component, and seven-case figures. [Results files](results/) · [Interactive leaderboard](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html).
 - **2026-09-21**: Added the authors' WeVisDoc submissions, retained in the [community result archive](data/README.md).

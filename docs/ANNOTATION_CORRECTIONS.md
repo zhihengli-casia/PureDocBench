@@ -109,6 +109,8 @@ Commit the regenerated `review/review_data.js` and `review/index.html`. Hover ov
 
 ## Maintainer Release Flow
 
+Accepted corrections are recorded with their original GT revision, before/after geometry, and source verification. The [2026-11-28 release record](gt_corrections/2026-11-28_issue12.json) contains the eight corrections reported in [issue #12](https://github.com/zhihengli-casia/PureDocBench/issues/12), verified against the original clean images and HTML. Exact release metadata and historical archives are linked from the [GT release notes](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/gt/README.md).
+
 1. Review correction patches visually.
 2. Apply accepted patches to `review_data.json`.
 3. Update `review_data.js`, `index.html` cache tags, and `GT_REPAIR_LOG.md`.
