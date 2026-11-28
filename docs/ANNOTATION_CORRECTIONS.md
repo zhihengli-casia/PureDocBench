@@ -19,7 +19,7 @@ The review app is a static HTML app for inspecting the GT annotations visually:
 - Repository file: [`review/index.html`](../review/index.html)
 - GitHub issue template: [New GT annotation correction issue](https://github.com/zhihengli-casia/PureDocBench/issues/new?template=annotation_error.yml)
 
-The GitHub repository does not include the full image release. For visual review, download the Hugging Face release, open the public review app, click `Load Images`, and select the extracted `images/clean` folder. The app uses `review_data.json` as a compact inspection view of the GT annotations.
+The GitHub repository does not include the full image release. For visual review, download the Hugging Face release, open the public review app, click `Load Images`, and select the extracted `images/clean` folder. The app uses `review_data.js` as a compact inspection view of the GT annotations.
 
 Local launch:
 
@@ -92,6 +92,21 @@ The review app exports this schema:
 
 For missing or duplicate annotations, use the case-level correction note. Maintainers will convert accepted notes into explicit `add_annotation`, `delete_annotation`, `update_type`, `update_text`, or `update_reading_order` changes in the next release log.
 
+Exports also include `base_gt_revision` and `base_gt_archive_sha256` to identify the exact released GT underlying the correction. Maintainers should verify both fields before applying a patch. Exports made by earlier app versions require checking against their original GT before porting a correction to the current release.
+
+## Refresh the review app after a GT release
+
+Download `gt/puredocbench_gt_latest.tar.gz` and `gt/latest.json` from the same Hugging Face commit revision. From the repository root, run:
+
+```bash
+python3 scripts/sync_review_gt.py /path/to/puredocbench_gt_latest.tar.gz /path/to/latest.json
+python3 scripts/sync_review_gt.py /path/to/puredocbench_gt_latest.tar.gz /path/to/latest.json --check
+```
+
+The script checks the archive SHA-256, page list, unique page and annotation IDs, bounding boxes, and release counts before updating any files. It rebuilds the displayed annotations from the released GT, including LaTeX for equations, and updates the data cache key. Matching-quality fields come from the release; boxed annotations without this metadata are shown as `unassessed`.
+
+Commit the regenerated `review/review_data.js` and `review/index.html`. Hover over the stable release label in the app to see the GT revision and SHA-256. Browser drafts are keyed by the archive digest: earlier drafts remain in their original storage and are kept separate from corrections to the current GT. The synchronization approach was contributed by [yucheng-du in issue #11](https://github.com/zhihengli-casia/PureDocBench/issues/11).
+
 ## Maintainer Release Flow
 
 1. Review correction patches visually.
@@ -123,3 +138,5 @@ huggingface-cli upload zhihengli-casia/puredocbench \
   --repo-type dataset \
   --commit-message "Update latest GT manifest"
 ```
+
+8. After publishing the GT archive and its `gt/latest.json`, refresh and commit the public review app using the commands above.

@@ -3,6 +3,7 @@ const DATA = window.REVIEW_DATA;
 const INTERNAL_VERSION = DATA.meta?.build_token || DATA.meta?.created_at || `${DATA.meta?.case_count || 0}-${DATA.meta?.total_items || 0}`;
 const PUBLIC_VERSION = DATA.meta?.public_annotation_version || DATA.meta?.annotation_version || INTERNAL_VERSION;
 const PUBLIC_VERSION_LABEL = DATA.meta?.public_annotation_version_label || PUBLIC_VERSION;
+const GT_REVISION = DATA.meta?.gt_revision;
 const STORAGE_VERSION = INTERNAL_VERSION;
 const STORAGE_KEY = `pdbFullGtCaseCompare1475:${STORAGE_VERSION}`;
 const CORRECTION_SCHEMA_VERSION = "puredocbench-annotation-correction-patch-v1";
@@ -210,7 +211,7 @@ function visibleAnnos(item) {
 function renderSummary() {
   $("summary").textContent = `${DATA.cases.length} cases · ${DATA.meta.total_items} annotations · ${DATA.meta.items_with_bbox} boxed · ${DATA.meta.items_unmatched} no bbox`;
   $("dataVersion").textContent = `Release: ${PUBLIC_VERSION_LABEL}`;
-  $("dataVersion").title = PUBLIC_VERSION_LABEL;
+  $("dataVersion").title = GT_REVISION ? `GT ${GT_REVISION} · SHA-256 ${DATA.meta.gt_archive_sha256}` : PUBLIC_VERSION_LABEL;
 }
 
 function renderFilters() {
@@ -648,7 +649,7 @@ function correctionPatchCases() {
           ...base,
           old_bbox: oldBbox,
           new_bbox: editedBbox,
-          old_poly: validBbox(oldBbox) ? bboxToPoly(oldBbox) : null,
+          old_poly: Array.isArray(anno.poly) ? [...anno.poly] : (validBbox(oldBbox) ? bboxToPoly(oldBbox) : null),
           new_poly: bboxToPoly(editedBbox),
           status,
           note
@@ -702,6 +703,10 @@ function exportCorrectionPatch() {
   const payload = {
     schema_version: CORRECTION_SCHEMA_VERSION,
     base_annotation_version: PUBLIC_VERSION,
+    ...(GT_REVISION && {
+      base_gt_revision: GT_REVISION,
+      base_gt_archive_sha256: DATA.meta.gt_archive_sha256
+    }),
     exported_at: new Date().toISOString(),
     source: "review",
     contributor: {
