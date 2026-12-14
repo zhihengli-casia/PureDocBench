@@ -1,9 +1,10 @@
 # Appendix · December 2026 scores
 
-The update includes 24 new models with more than 4,300 scored pages out of 4,425. Eight scored all pages. The other 16 are listed below. Each track uses its scored pages only. Avg₃ weights the three tracks equally.
+Of the 25 new models, 24 scored more than 4,300 of the 4,425 pages. OXR-1.0 is the sole exception (1,471 Clean, 1,462 Digital, 1,366 Real). Eight models scored all pages. The other 17 are listed below. Each track uses its scored pages only. Avg₃ weights the three tracks equally.
 
 | Pages scored | Models |
 | ---: | --- |
+| 4,299 | OXR-1.0 |
 | 4,311 | Gemini 4 Carbon |
 | 4,367 | Unlimited-OCR-2 |
 | 4,384 | Granite-Docling-v2-2B |
