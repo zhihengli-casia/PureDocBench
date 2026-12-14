@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/Dataset-Hugging%20Face-yellow"></a>
-  <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="Interactive leaderboard" src="https://img.shields.io/badge/Leaderboard-60%20models-blue"></a>
+  <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="Interactive leaderboard" src="https://img.shields.io/badge/Leaderboard-Interactive-blue"></a>
   <a href="LICENSE_DATA"><img alt="Data License" src="https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey"></a>
   <a href="LICENSE"><img alt="Code License" src="https://img.shields.io/badge/Code-MIT-green"></a>
 </p>
@@ -36,20 +36,20 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Main Leaderboard
 
-The main leaderboard includes **86 models**. The 84 reference models comprise 15 pipelines, 25 end-to-end specialists and 44 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column. Fractions show pages scored.
+The main leaderboard includes **79 models**. The 77 reference models comprise 15 pipelines, 24 end-to-end specialists and 38 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
 
 <p align="center">
   <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="View Model Rankings" src="https://img.shields.io/badge/View_Model_Rankings-3157d5?style=for-the-badge"></a><br>
-  <sub>The interactive snapshot is ranked by Avg₃ by default. Search, filter, or click a metric header to view its ranking.</sub>
+  <sub>Ranked by Avg₃ by default. Search, filter, or click a metric header to view its ranking.</sub>
 </p>
 
 <table>
   <thead><tr><th align="left">Model (release)</th><th align="right">Clean ↑</th><th align="right">Digital ↑</th><th align="right">Real ↑</th><th align="right">Avg<sub>3</sub> ↑</th></tr></thead>
   <tbody>
     <tr><th colspan="5" align="left">Pipeline / multi-stage specialists (15)</th></tr>
-    <tr><td>PaddleOCR-VL-1.8 (4424/4425)</td><td align="right">84.44</td><td align="right">80.90</td><td align="right">75.47</td><td align="right">80.27</td></tr>
-    <tr><td>VenusOCR (4424/4425)</td><td align="right">72.03</td><td align="right">66.51</td><td align="right">61.59</td><td align="right">66.71</td></tr>
-    <tr><td>OCRia-nano-1</td><td align="right">41.18</td><td align="right">36.08</td><td align="right">30.86</td><td align="right">36.04</td></tr>
+    <tr><td><a href="https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8">PaddleOCR-VL-1.8</a> (2026-12)</td><td align="right">84.44</td><td align="right">80.90</td><td align="right">75.47</td><td align="right">80.27</td></tr>
+    <tr><td><a href="https://huggingface.co/flow3rdown/VenusOCR">VenusOCR</a> (2026-11)</td><td align="right">72.03</td><td align="right">66.51</td><td align="right">61.59</td><td align="right">66.71</td></tr>
+    <tr><td><a href="https://www.llamaindex.ai/blog/introducing-ocria-nano-1">OCRia-nano-1</a> (2026-11)</td><td align="right">41.18</td><td align="right">36.08</td><td align="right">30.86</td><td align="right">36.04</td></tr>
     <tr><td><a href="https://huggingface.co/tencent/Youtu-Parsing">YouTu-Parsing</a> (2026-01)</td><td align="right">75.02</td><td align="right">69.66</td><td align="right">60.29</td><td align="right">68.32</td></tr>
     <tr><td><a href="https://huggingface.co/dots-studio/dots.mocr">DotsMOCR</a> (2026-03)</td><td align="right">76.27</td><td align="right">73.16</td><td align="right">61.73</td><td align="right">70.39</td></tr>
     <tr><td><a href="https://huggingface.co/zai-org/GLM-OCR">GLM-OCR</a> (2026-02)</td><td align="right">68.65</td><td align="right">63.06</td><td align="right">58.31</td><td align="right">63.34</td></tr>
@@ -62,13 +62,12 @@ The main leaderboard includes **86 models**. The 84 reference models comprise 15
     <tr><td><a href="https://huggingface.co/topdu/OpenOCR">OpenOCR</a> (2024-11)</td><td align="right">32.70</td><td align="right">30.03</td><td align="right">25.73</td><td align="right">29.49</td></tr>
     <tr><td><a href="https://huggingface.co/ByteDance/Dolphin-v2">Dolphin-v2</a> (2025-12)</td><td align="right">65.90</td><td align="right">60.24</td><td align="right">44.92</td><td align="right">57.02</td></tr>
     <tr><td><a href="https://huggingface.co/StarDoc-AI/TeleOCR">TeleOCR</a> (2026-08)</td><td align="right">87.16</td><td align="right">79.40</td><td align="right">69.08</td><td align="right">78.55</td></tr>
-    <tr><th colspan="5" align="left">End-to-end specialists (25)</th></tr>
-    <tr><td>LightOnOCR-3-4B (4417/4425)</td><td align="right">78.29</td><td align="right">75.80</td><td align="right">71.83</td><td align="right">75.31</td></tr>
-    <tr><td>OCRia-1</td><td align="right">70.33</td><td align="right">68.44</td><td align="right">63.34</td><td align="right">67.37</td></tr>
-    <tr><td>Unlimited-OCR-2 (4367/4425)</td><td align="right">73.68</td><td align="right">66.24</td><td align="right">57.80</td><td align="right">65.91</td></tr>
-    <tr><td>granite-docling-v2-2b (4384/4425)</td><td align="right">69.01</td><td align="right">64.19</td><td align="right">57.85</td><td align="right">63.68</td></tr>
-    <tr><td>Nemotron-3.5-Parse (4422/4425)</td><td align="right">66.59</td><td align="right">63.63</td><td align="right">59.22</td><td align="right">63.15</td></tr>
-    <tr><td>granite-docling-v2-500m (4046/4425)</td><td align="right">65.59</td><td align="right">61.84</td><td align="right">53.01</td><td align="right">60.15</td></tr>
+    <tr><th colspan="5" align="left">End-to-end specialists (24)</th></tr>
+    <tr><td><a href="https://huggingface.co/lightonai/LightOnOCR-3-4B">LightOnOCR-3-4B</a> (2026-10)</td><td align="right">78.29</td><td align="right">75.80</td><td align="right">71.83</td><td align="right">75.31</td></tr>
+    <tr><td><a href="https://huggingface.co/llamaindex/OCRia-1">OCRia-1</a> (2026-11)</td><td align="right">70.33</td><td align="right">68.44</td><td align="right">63.34</td><td align="right">67.37</td></tr>
+    <tr><td><a href="https://huggingface.co/baidu/Unlimited-OCR-2">Unlimited-OCR-2</a> (2026-10)</td><td align="right">73.68</td><td align="right">66.24</td><td align="right">57.80</td><td align="right">65.91</td></tr>
+    <tr><td><a href="https://huggingface.co/ibm-granite/granite-docling-v2-2b">Granite-Docling-v2-2B</a> (2026-11)</td><td align="right">69.01</td><td align="right">64.19</td><td align="right">57.85</td><td align="right">63.68</td></tr>
+    <tr><td><a href="https://huggingface.co/nvidia/Nemotron-3.5-Parse">Nemotron-3.5-Parse</a> (2026-10)</td><td align="right">66.59</td><td align="right">63.63</td><td align="right">59.22</td><td align="right">63.15</td></tr>
     <tr><td><a href="https://huggingface.co/ATH-MaaS/OvisOCR2">OvisOCR2</a> (2026-07)</td><td align="right">81.53</td><td align="right">77.29</td><td align="right">66.49</td><td align="right">75.10</td></tr>
     <tr><td><a href="https://huggingface.co/acvlab/ABot-OCR">ABot-OCR</a> (2026-05)</td><td align="right">76.92</td><td align="right">72.43</td><td align="right">61.77</td><td align="right">70.37</td></tr>
     <tr><td><a href="https://huggingface.co/baidu/Qianfan-OCR">Qianfan-OCR</a> (2026-03)</td><td align="right">57.22</td><td align="right">50.85</td><td align="right">45.06</td><td align="right">51.04</td></tr>
@@ -88,25 +87,19 @@ The main leaderboard includes **86 models**. The 84 reference models comprise 15
     <tr><td><a href="https://huggingface.co/nanonets/Nanonets-OCR2-3B">Nanonets-OCR2</a> (2025-10)</td><td align="right">64.83</td><td align="right">61.23</td><td align="right">49.03</td><td align="right">58.36</td></tr>
     <tr><td><a href="https://huggingface.co/ChatDOC/OCRFlux-3B">OCRFlux-3B</a> (2025-06)</td><td align="right">47.14</td><td align="right">41.82</td><td align="right">37.21</td><td align="right">42.06</td></tr>
     <tr><td><a href="https://huggingface.co/Logics-MLLM/Logics-Parsing-v2">Logics-Parsing-v2</a> (2026-02)</td><td align="right">76.35</td><td align="right">73.85</td><td align="right">67.64</td><td align="right">72.61</td></tr>
-    <tr><th colspan="5" align="left">General-purpose VLMs (44)</th></tr>
-    <tr><td>Claude-Opus-5.5 (3176/4425)</td><td align="right">88.37</td><td align="right"><strong>86.23</strong></td><td align="right">82.89</td><td align="right"><strong>85.83</strong></td></tr>
-    <tr><td>Gemini-4-carbon (4311/4425)</td><td align="right">86.87</td><td align="right">85.38</td><td align="right">84.69</td><td align="right">85.65</td></tr>
-    <tr><td>Gemini-3.8-flash (2737/4425)</td><td align="right">84.22</td><td align="right">85.04</td><td align="right"><strong>86.23</strong></td><td align="right">85.16</td></tr>
-    <tr><td>GPT-6.2-astra</td><td align="right">87.64</td><td align="right">85.36</td><td align="right">80.22</td><td align="right">84.41</td></tr>
-    <tr><td>GPT-6.2-sol</td><td align="right">87.28</td><td align="right">84.68</td><td align="right">80.65</td><td align="right">84.20</td></tr>
-    <tr><td>gemini-3-flash (2936/4425)</td><td align="right">85.00</td><td align="right">82.19</td><td align="right">82.61</td><td align="right">83.27</td></tr>
-    <tr><td>gemini-3.1-flash-lite (2938/4425)</td><td align="right">84.13</td><td align="right">83.52</td><td align="right">81.71</td><td align="right">83.12</td></tr>
-    <tr><td>GPT-6-astra</td><td align="right">86.45</td><td align="right">83.65</td><td align="right">78.81</td><td align="right">82.97</td></tr>
-    <tr><td>Claude-Sonnet-5.5 (3184/4425)</td><td align="right">85.54</td><td align="right">83.65</td><td align="right">79.15</td><td align="right">82.78</td></tr>
-    <tr><td>GPT-6.1-sol</td><td align="right">87.11</td><td align="right">83.30</td><td align="right">77.16</td><td align="right">82.52</td></tr>
-    <tr><td>Qwen4-35B-A3B (4421/4425)</td><td align="right">84.28</td><td align="right">83.39</td><td align="right">77.81</td><td align="right">81.83</td></tr>
-    <tr><td>Gemini-2.5-flash (4208/4425)</td><td align="right">80.34</td><td align="right">80.52</td><td align="right">76.10</td><td align="right">78.99</td></tr>
-    <tr><td>Kimi-K3 (4424/4425)</td><td align="right">78.91</td><td align="right">77.73</td><td align="right">74.54</td><td align="right">77.06</td></tr>
-    <tr><td>GPT-6-sol (4422/4425)</td><td align="right">83.69</td><td align="right">77.82</td><td align="right">69.63</td><td align="right">77.05</td></tr>
-    <tr><td>GPT-6-luna</td><td align="right">82.13</td><td align="right">77.13</td><td align="right">67.36</td><td align="right">75.54</td></tr>
-    <tr><td>GLM-4.6V (4424/4425)</td><td align="right">77.13</td><td align="right">74.52</td><td align="right">65.95</td><td align="right">72.53</td></tr>
-    <tr><td>GPT-5.6-terra (4421/4425)</td><td align="right">75.71</td><td align="right">73.24</td><td align="right">64.69</td><td align="right">71.21</td></tr>
-    <tr><td>Qwen3-VL-235B-A22B-Instruct (4417/4425)</td><td align="right">71.73</td><td align="right">69.26</td><td align="right">59.56</td><td align="right">66.85</td></tr>
+    <tr><th colspan="5" align="left">General-purpose VLMs (38)</th></tr>
+    <tr><td><a href="https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon">Gemini 4 Carbon</a> (2026-11)</td><td align="right">86.87</td><td align="right"><strong>85.38</strong></td><td align="right"><strong>84.69</strong></td><td align="right"><strong>85.65</strong></td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6.2-astra">GPT-6.2 Astra</a> (2026-11)</td><td align="right">87.64</td><td align="right">85.36</td><td align="right">80.22</td><td align="right">84.41</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol">GPT-6.2 Sol</a> (2026-11)</td><td align="right">87.28</td><td align="right">84.68</td><td align="right">80.65</td><td align="right">84.20</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6-astra">GPT-6 Astra</a> (2026-09)</td><td align="right">86.45</td><td align="right">83.65</td><td align="right">78.81</td><td align="right">82.97</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6.1-sol">GPT-6.1 Sol</a> (2026-09)</td><td align="right">87.11</td><td align="right">83.30</td><td align="right">77.16</td><td align="right">82.52</td></tr>
+    <tr><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a> (2026-12)</td><td align="right">84.28</td><td align="right">83.39</td><td align="right">77.81</td><td align="right">81.83</td></tr>
+    <tr><td><a href="https://huggingface.co/moonshotai/Kimi-K3">Kimi K3</a> (2026-07)</td><td align="right">78.91</td><td align="right">77.73</td><td align="right">74.54</td><td align="right">77.06</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6-sol">GPT-6 Sol</a> (2026-09)</td><td align="right">83.69</td><td align="right">77.82</td><td align="right">69.63</td><td align="right">77.05</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-6-luna">GPT-6 Luna</a> (2026-09)</td><td align="right">82.13</td><td align="right">77.13</td><td align="right">67.36</td><td align="right">75.54</td></tr>
+    <tr><td><a href="https://huggingface.co/zai-org/GLM-4.6V">GLM-4.6V</a> (2025-12)</td><td align="right">77.13</td><td align="right">74.52</td><td align="right">65.95</td><td align="right">72.53</td></tr>
+    <tr><td><a href="https://developers.openai.com/api/docs/models/gpt-5.6-terra">GPT-5.6 Terra</a> (2026-07)</td><td align="right">75.71</td><td align="right">73.24</td><td align="right">64.69</td><td align="right">71.21</td></tr>
+    <tr><td><a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct">Qwen3-VL-235B-A22B</a> (2025-09)</td><td align="right">71.73</td><td align="right">69.26</td><td align="right">59.56</td><td align="right">66.85</td></tr>
     <tr><td><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen3.8-27B</a> (2026-08)</td><td align="right">80.45</td><td align="right">78.86</td><td align="right">73.59</td><td align="right">77.63</td></tr>
     <tr><td><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen3.8-Flash-Next</a> (2026-08)</td><td align="right">72.23</td><td align="right">70.96</td><td align="right">62.42</td><td align="right">68.54</td></tr>
     <tr><td><a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B">Qwen3.6-35B-A3B</a> (2026-04)</td><td align="right">72.14</td><td align="right">69.16</td><td align="right">60.12</td><td align="right">67.14</td></tr>
@@ -140,7 +133,7 @@ The main leaderboard includes **86 models**. The 84 reference models comprise 15
 </table>
 
 
-Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3. Reading order is evaluated separately. [Reference track scores](results/leaderboard.csv), [component metrics](results/components.csv), or [per-domain metrics](results/category_components.csv).
+Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3. Reading order is evaluated separately. [Reference track scores](results/leaderboard.csv), [component metrics](results/components.csv), or [per-domain metrics](results/category_components.csv). [Appendix](results/APPENDIX.md)
 
 Blue Wolf Labs reported full-set scores on **GT 2026-07-28**, including the half used for configuration selection. [Both GT revisions and the evaluation protocol](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) are available. The community filter groups these two submissions with the historical NaviDC-OCR entry. [Sources and archives](data/README.md)
 
