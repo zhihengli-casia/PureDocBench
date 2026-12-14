@@ -29,9 +29,9 @@ PureDocBench 评测文本、公式、表格和阅读顺序。文档图像由 HTM
 
 ## 模型结果
 
-[完整主榜](../README.md#main-leaderboard)收录 **60 个模型**，包括原有的 13 个多阶段专用模型、19 个端到端专用模型、26 个通用视觉语言模型，以及 [BlueWolf-Tsuki 和 BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) 两款 API 系统。后两项为作者自报成绩，使用 2026-07-28 版 GT，覆盖全部页面，包含用于选择配置的半数页面。
+[完整主榜](../README.md#main-leaderboard)收录 **84 个模型**，包括 17 个多阶段专用模型、27 个端到端专用模型、38 个通用视觉语言模型，以及 [BlueWolf-Tsuki 和 BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) 两款 API 系统。后两项为作者自报成绩，使用 2026-07-28 版 GT，覆盖全部页面，包含用于选择配置的半数页面。
 
-[交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)支持按模型搜索、类别筛选和各项指标排序，默认展示上述 60 个模型。PaddleOCR-VL-1.6 条目已更新为 [PP-DocLayoutV3 + PaddleOCR-VL-1.6 的重算结果](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html?search=paddleocr-vl-1.6)。社区筛选项展示两项 Blue Wolf Labs 提交和 NaviDC-OCR 的历史结果。[三轨结果](../results/leaderboard.csv)、[组件指标](../results/components.csv)和[领域指标](../results/category_components.csv)均可下载。
+[交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)支持按模型搜索、类别筛选和各项指标排序。社区筛选项展示两项 Blue Wolf Labs 提交和 NaviDC-OCR 的历史结果。[三轨结果](../results/leaderboard.csv)、[组件指标](../results/components.csv)和[领域指标](../results/category_components.csv)均可下载。
 
 Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3；阅读顺序单独评测。历史提交及来源说明保留在 [data/](../data/README.md)。
 
@@ -40,7 +40,7 @@ Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3；阅读顺序�
 三轨均分与相对 Clean 的分数损失展示各模型在不同图像条件下的表现，负损失表示分数提升。
 
 <p align="center">
-  <a href="../assets/figures/model_rankings.png"><img src="../assets/figures/model_rankings.png" alt="58 模型的准确率与三轨鲁棒性比较" width="100%"></a>
+  <a href="../assets/figures/model_rankings.svg"><img src="../assets/figures/model_rankings.svg" alt="84 个模型的准确率与三轨鲁棒性比较" width="100%"></a>
 </p>
 
 ### 组件表现
@@ -48,7 +48,7 @@ Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3；阅读顺序�
 各项指标取三轨平均。文本和阅读顺序转换为 100 × (1 − Edit)，公式使用 CDM，表格使用 TEDS，数值越高表示表现越好。不同模型在不同组件上具有优势。
 
 <p align="center">
-  <a href="../assets/figures/component_profiles.png"><img src="../assets/figures/component_profiles.png" alt="58 模型的文本、公式、表格及阅读顺序表现" width="100%"></a>
+  <a href="../assets/figures/component_profiles.svg"><img src="../assets/figures/component_profiles.svg" alt="84 个模型的文本、公式、表格及阅读顺序表现" width="100%"></a>
 </p>
 
 ## 数据构造
