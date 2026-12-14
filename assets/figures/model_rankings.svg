@@ -1,0 +1,628 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="4496" viewBox="0 0 2800 4496" font-family="Times New Roman,Liberation Serif,serif">
+<title>Accuracy and robustness across 84 models</title>
+<rect x="0" y="0" width="2800" height="4496" fill="#ffffff"/>
+<rect x="17" y="17" width="1681" height="101" fill="#eff5fa" stroke="#c6d7e6" stroke-width="2"/>
+<rect x="1723" y="17" width="1060" height="101" fill="#faf1ec" stroke="#e5c7b6" stroke-width="2"/>
+<text x="49" y="80.06" fill="#102941" font-size="52" font-weight="bold" textLength="146.43" lengthAdjust="spacingAndGlyphs">Group</text>
+<rect x="216" y="35" width="2" height="65" fill="#b5c9d9"/>
+<rect x="253" y="44" width="48" height="48" fill="#88afd6" stroke="#4176ac" stroke-width="2"/>
+<text x="320" y="80.01" fill="#102941" font-size="50" textLength="163.87" lengthAdjust="spacingAndGlyphs">Pipeline</text>
+<rect x="597.87" y="44" width="48" height="48" fill="#b498cf" stroke="#8359a7" stroke-width="2"/>
+<text x="664.87" y="85.02" fill="#102941" font-size="50" textLength="224.93" lengthAdjust="spacingAndGlyphs">End-to-end</text>
+<rect x="1003.79" y="44" width="48" height="48" fill="#83beb2" stroke="#338b7c" stroke-width="2"/>
+<text x="1070.79" y="84.98" fill="#102941" font-size="50" textLength="280.93" lengthAdjust="spacingAndGlyphs">General VLM</text>
+<rect x="1465.73" y="44" width="48" height="48" fill="#e8bb62" stroke="#a87015" stroke-width="2"/>
+<text x="1532.73" y="85.36" fill="#102941" font-size="50" textLength="105.57" lengthAdjust="spacingAndGlyphs">API*</text>
+<text x="1755" y="79.65" fill="#102941" font-size="52" font-weight="bold" textLength="114.61" lengthAdjust="spacingAndGlyphs">Drop</text>
+<rect x="1906" y="35" width="2" height="65" fill="#d3b5a6"/>
+<rect x="1944" y="43" width="49" height="50" fill="#70a5cd"/>
+<text x="2009" y="79.48" fill="#102941" font-size="48" textLength="296.34" lengthAdjust="spacingAndGlyphs">Clean − Digital</text>
+<rect x="2400" y="43" width="49" height="50" fill="#d57c60"/>
+<text x="2465" y="84.3" fill="#102941" font-size="48" textLength="250.99" lengthAdjust="spacingAndGlyphs">Clean − Real</text>
+<rect x="284" y="580" width="2478" height="2" fill="#96abbe"/>
+<text x="259" y="595.28" text-anchor="end" fill="#47617a" font-size="43" textLength="21.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="500" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="515.28" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="420" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="435.28" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">40</text>
+<rect x="284" y="340" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="355.28" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">60</text>
+<rect x="284" y="260" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="275.28" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">80</text>
+<rect x="284" y="180" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="195.28" text-anchor="end" fill="#47617a" font-size="43" textLength="64.5" lengthAdjust="spacingAndGlyphs">100</text>
+<rect x="284" y="181" width="2" height="400" fill="#99afc2"/>
+<text transform="translate(130 373) rotate(-90)" y="11.04" text-anchor="middle" fill="#102941" font-size="48" font-weight="bold" textLength="138.23" lengthAdjust="spacingAndGlyphs">Avg₃ ↑</text>
+<rect x="284" y="845" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="858.68" text-anchor="end" fill="#47617a" font-size="39" textLength="41.49" lengthAdjust="spacingAndGlyphs">−5</text>
+<rect x="284" y="805" width="2478" height="3" fill="#7791a9"/>
+<text x="259" y="818.95" text-anchor="end" fill="#47617a" font-size="39" textLength="19.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="725" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="738.95" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">10</text>
+<rect x="284" y="645" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="658.95" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="630" width="2" height="216" fill="#99afc2"/>
+<text transform="translate(130 734) rotate(-90)" y="10.31" text-anchor="middle" fill="#102941" font-size="46" font-weight="bold" textLength="135.89" lengthAdjust="spacingAndGlyphs">Drop ↓</text>
+<rect x="305.25" y="239.65" width="75.5" height="340.1" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="343" y="221.97" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">85.65</text>
+<text x="343" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">1</text>
+<rect x="309" y="794.03" width="31" height="11.97" fill="#70a5cd"/>
+<rect x="346" y="788.53" width="31" height="17.47" fill="#d57c60"/>
+<text transform="translate(347 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="327.57" lengthAdjust="spacingAndGlyphs">Gemini 4 Carbon</text>
+<rect x="423.25" y="244.61" width="75.5" height="335.14" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="461" y="226.93" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">84.41</text>
+<text x="461" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">2</text>
+<rect x="427" y="787.76" width="31" height="18.24" fill="#70a5cd"/>
+<rect x="464" y="746.67" width="31" height="59.33" fill="#d57c60"/>
+<text transform="translate(465 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="269.71" lengthAdjust="spacingAndGlyphs">GPT-6.2 Astra</text>
+<rect x="541.25" y="245.45" width="75.5" height="334.3" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="579" y="227.77" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">84.20</text>
+<text x="579" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">3</text>
+<rect x="545" y="785.19" width="31" height="20.81" fill="#70a5cd"/>
+<rect x="582" y="752.91" width="31" height="53.09" fill="#d57c60"/>
+<text transform="translate(583 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="225.76" lengthAdjust="spacingAndGlyphs">GPT-6.2 Sol</text>
+<rect x="659.25" y="245.69" width="75.5" height="334.06" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="697" y="228.01" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">84.14</text>
+<text x="697" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">4</text>
+<rect x="663" y="786.26" width="31" height="19.74" fill="#70a5cd"/>
+<rect x="700" y="744.19" width="31" height="61.81" fill="#d57c60"/>
+<text transform="translate(701 873) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="205.35" lengthAdjust="spacingAndGlyphs">OvisOCR3</text>
+<rect x="777.25" y="250.37" width="75.5" height="329.38" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="815" y="232.69" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">82.97</text>
+<text x="815" y="556.49" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">5</text>
+<rect x="781" y="783.56" width="31" height="22.44" fill="#70a5cd"/>
+<rect x="818" y="744.82" width="31" height="61.18" fill="#d57c60"/>
+<text transform="translate(819 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="236.71" lengthAdjust="spacingAndGlyphs">GPT-6 Astra</text>
+<rect x="895.25" y="252.17" width="75.5" height="327.58" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="933" y="234.49" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">82.52</text>
+<text x="933" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">6</text>
+<rect x="899" y="775.56" width="31" height="30.44" fill="#70a5cd"/>
+<rect x="936" y="726.42" width="31" height="79.58" fill="#d57c60"/>
+<text transform="translate(937 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="225.76" lengthAdjust="spacingAndGlyphs">GPT-6.1 Sol</text>
+<rect x="1013.25" y="254.93" width="75.5" height="324.82" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1051" y="237.24" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">81.83</text>
+<text x="1051" y="556.71" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">7</text>
+<rect x="1017" y="798.87" width="31" height="7.13" fill="#70a5cd"/>
+<rect x="1054" y="754.28" width="31" height="51.72" fill="#d57c60"/>
+<text transform="translate(1055 873) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="317.78" lengthAdjust="spacingAndGlyphs">Qwen4-35B-A3B</text>
+<rect x="1131.25" y="257.49" width="75.5" height="322.26" fill="#e8bb62" stroke="#a87015" stroke-width="2.5"/>
+<text x="1169" y="239.81" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">81.19</text>
+<text x="1169" y="556.71" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">8</text>
+<rect x="1135" y="750" width="31" height="56" fill="#70a5cd"/>
+<rect x="1172" y="674.4" width="31" height="131.6" fill="#d57c60"/>
+<text transform="translate(1173 873) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="294.27" lengthAdjust="spacingAndGlyphs">BlueWolf-Tsuki</text>
+<rect x="1249.25" y="261.17" width="75.5" height="318.58" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1287" y="243.49" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">80.27</text>
+<text x="1287" y="556.71" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="20.02" lengthAdjust="spacingAndGlyphs">9</text>
+<rect x="1253" y="777.71" width="31" height="28.29" fill="#70a5cd"/>
+<rect x="1290" y="734.27" width="31" height="71.73" fill="#d57c60"/>
+<text transform="translate(1291 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="372.78" lengthAdjust="spacingAndGlyphs">PaddleOCR-VL-1.8</text>
+<rect x="1367.25" y="262.53" width="75.5" height="317.22" fill="#e8bb62" stroke="#a87015" stroke-width="2.5"/>
+<text x="1405" y="244.84" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">79.93</text>
+<text x="1405" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">10</text>
+<rect x="1371" y="741.6" width="31" height="64.4" fill="#70a5cd"/>
+<rect x="1408" y="664.96" width="31" height="141.04" fill="#d57c60"/>
+<text transform="translate(1409 873) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="300.72" lengthAdjust="spacingAndGlyphs">BlueWolf-Hoshi</text>
+<rect x="1485.25" y="263.49" width="75.5" height="316.26" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1523" y="245.81" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">79.69</text>
+<text x="1523" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="38.06" lengthAdjust="spacingAndGlyphs">11</text>
+<rect x="1489" y="789.92" width="31" height="16.08" fill="#70a5cd"/>
+<rect x="1526" y="741.6" width="31" height="64.4" fill="#d57c60"/>
+<text transform="translate(1527 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="292.1" lengthAdjust="spacingAndGlyphs">GLM-5.3-Flash</text>
+<rect x="1603.25" y="268.05" width="75.5" height="311.7" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1641" y="250.31" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">78.55</text>
+<text x="1641" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">12</text>
+<rect x="1607" y="743.92" width="31" height="62.08" fill="#70a5cd"/>
+<rect x="1644" y="661.36" width="31" height="144.64" fill="#d57c60"/>
+<text transform="translate(1645 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="174.37" lengthAdjust="spacingAndGlyphs">TeleOCR</text>
+<rect x="1721.25" y="269.17" width="75.5" height="310.58" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1759" y="251.49" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">78.27</text>
+<text x="1759" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">13</text>
+<rect x="1725" y="799.12" width="31" height="6.88" fill="#70a5cd"/>
+<rect x="1762" y="772.08" width="31" height="33.92" fill="#d57c60"/>
+<text transform="translate(1763 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="319.02" lengthAdjust="spacingAndGlyphs">Gemini 3.6 Flash</text>
+<rect x="1839.25" y="271.73" width="75.5" height="308.02" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1877" y="254.04" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">77.63</text>
+<text x="1877" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">14</text>
+<rect x="1843" y="793.28" width="31" height="12.72" fill="#70a5cd"/>
+<rect x="1880" y="751.12" width="31" height="54.88" fill="#d57c60"/>
+<text transform="translate(1881 873) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="253" lengthAdjust="spacingAndGlyphs">Qwen3.8-27B</text>
+<rect x="1957.25" y="272.29" width="75.5" height="307.46" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1995" y="254.61" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">77.49</text>
+<text x="1995" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">15</text>
+<rect x="1961" y="790.73" width="31" height="15.27" fill="#70a5cd"/>
+<rect x="1998" y="695.13" width="31" height="110.87" fill="#d57c60"/>
+<text transform="translate(1999 873) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="349.53" lengthAdjust="spacingAndGlyphs">Logics-Parsing-V3</text>
+<rect x="2075.25" y="273.97" width="75.5" height="305.78" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2113" y="256.29" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">77.07</text>
+<text x="2113" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">16</text>
+<rect x="2079" y="725.6" width="31" height="80.4" fill="#70a5cd"/>
+<rect x="2116" y="744.24" width="31" height="61.76" fill="#d57c60"/>
+<text transform="translate(2117 873) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="278.76" lengthAdjust="spacingAndGlyphs">Claude Opus 5</text>
+<rect x="2193.25" y="274.01" width="75.5" height="305.74" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2231" y="256.33" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">77.06</text>
+<text x="2231" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">17</text>
+<rect x="2197" y="796.52" width="31" height="9.48" fill="#70a5cd"/>
+<rect x="2234" y="770.99" width="31" height="35.01" fill="#d57c60"/>
+<text transform="translate(2235 873) rotate(-36)" y="14.6" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="162.55" lengthAdjust="spacingAndGlyphs">Kimi K3</text>
+<rect x="2311.25" y="274.05" width="75.5" height="305.7" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2349" y="256.37" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">77.05</text>
+<text x="2349" y="556.71" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">18</text>
+<rect x="2315" y="759.02" width="31" height="46.98" fill="#70a5cd"/>
+<rect x="2352" y="693.51" width="31" height="112.49" fill="#d57c60"/>
+<text transform="translate(2353 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="192.76" lengthAdjust="spacingAndGlyphs">GPT-6 Sol</text>
+<rect x="2429.25" y="279.97" width="75.5" height="299.78" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2467" y="261.99" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">75.57</text>
+<text x="2467" y="556.71" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">19</text>
+<rect x="2433" y="793.22" width="31" height="12.78" fill="#70a5cd"/>
+<rect x="2470" y="722.39" width="31" height="83.61" fill="#d57c60"/>
+<text transform="translate(2471 873) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="259.9" lengthAdjust="spacingAndGlyphs">WeVisDoc-4B</text>
+<rect x="2547.25" y="280.09" width="75.5" height="299.66" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2585" y="262.41" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">75.54</text>
+<text x="2585" y="556.72" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="2551" y="765.98" width="31" height="40.02" fill="#70a5cd"/>
+<rect x="2588" y="687.86" width="31" height="118.14" fill="#d57c60"/>
+<text transform="translate(2589 873) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="234.35" lengthAdjust="spacingAndGlyphs">GPT-6 Luna</text>
+<rect x="2665.25" y="281.01" width="75.5" height="298.74" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2703" y="263.32" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">75.31</text>
+<text x="2703" y="556.94" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">21</text>
+<rect x="2669" y="786.12" width="31" height="19.88" fill="#70a5cd"/>
+<rect x="2706" y="754.34" width="31" height="51.66" fill="#d57c60"/>
+<text transform="translate(2707 873) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="361.82" lengthAdjust="spacingAndGlyphs">LightOnOCR-3-4B</text>
+<rect x="16" y="1140.11" width="2768" height="3" fill="#d4e0eb"/>
+<rect x="284" y="1590.11" width="2478" height="2" fill="#96abbe"/>
+<text x="259" y="1605.39" text-anchor="end" fill="#47617a" font-size="43" textLength="21.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="1510.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1525.39" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="1430.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1445.39" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">40</text>
+<rect x="284" y="1350.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1365.39" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">60</text>
+<rect x="284" y="1270.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1285.39" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">80</text>
+<rect x="284" y="1190.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1205.39" text-anchor="end" fill="#47617a" font-size="43" textLength="64.5" lengthAdjust="spacingAndGlyphs">100</text>
+<rect x="284" y="1191.11" width="2" height="400" fill="#99afc2"/>
+<text transform="translate(130 1383.11) rotate(-90)" y="11.04" text-anchor="middle" fill="#102941" font-size="48" font-weight="bold" textLength="138.23" lengthAdjust="spacingAndGlyphs">Avg₃ ↑</text>
+<rect x="284" y="1855.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1868.79" text-anchor="end" fill="#47617a" font-size="39" textLength="41.49" lengthAdjust="spacingAndGlyphs">−5</text>
+<rect x="284" y="1815.11" width="2478" height="3" fill="#7791a9"/>
+<text x="259" y="1829.06" text-anchor="end" fill="#47617a" font-size="39" textLength="19.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="1735.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1749.06" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">10</text>
+<rect x="284" y="1655.11" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="1669.06" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="1640.11" width="2" height="216" fill="#99afc2"/>
+<text transform="translate(130 1744.11) rotate(-90)" y="10.31" text-anchor="middle" fill="#102941" font-size="46" font-weight="bold" textLength="135.89" lengthAdjust="spacingAndGlyphs">Drop ↓</text>
+<rect x="305.25" y="1291.96" width="75.5" height="297.9" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="343" y="1274.28" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">75.10</text>
+<text x="343" y="1567.05" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">22</text>
+<rect x="309" y="1782.19" width="31" height="33.92" fill="#70a5cd"/>
+<rect x="346" y="1695.79" width="31" height="120.32" fill="#d57c60"/>
+<text transform="translate(347 1883.11) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="205.35" lengthAdjust="spacingAndGlyphs">OvisOCR2</text>
+<rect x="423.25" y="1295.92" width="75.5" height="293.94" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="461" y="1278.24" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="96.57" lengthAdjust="spacingAndGlyphs">74.11</text>
+<text x="461" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">23</text>
+<rect x="427" y="1816.11" width="31" height="1.6" fill="#70a5cd"/>
+<rect x="464" y="1765.79" width="31" height="50.32" fill="#d57c60"/>
+<text transform="translate(465 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="394.78" lengthAdjust="spacingAndGlyphs">Qwen3.5-122B-A10B</text>
+<rect x="541.25" y="1296.68" width="75.5" height="293.18" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="579" y="1278.99" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">73.92</text>
+<text x="579" y="1567.05" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">24</text>
+<rect x="545" y="1799.71" width="31" height="16.4" fill="#70a5cd"/>
+<rect x="582" y="1725.39" width="31" height="90.72" fill="#d57c60"/>
+<text transform="translate(583 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="134.43" lengthAdjust="spacingAndGlyphs">FD-RL</text>
+<rect x="659.25" y="1297.6" width="75.5" height="292.26" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="697" y="1279.91" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">73.69</text>
+<text x="697" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">25</text>
+<rect x="663" y="1794.11" width="31" height="22.01" fill="#70a5cd"/>
+<rect x="700" y="1708.95" width="31" height="107.16" fill="#d57c60"/>
+<text transform="translate(701 1883.11) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="259.9" lengthAdjust="spacingAndGlyphs">WeVisDoc-2B</text>
+<rect x="777.25" y="1301.92" width="75.5" height="287.94" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="815" y="1284.24" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">72.61</text>
+<text x="815" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">26</text>
+<rect x="781" y="1796.11" width="31" height="20" fill="#70a5cd"/>
+<rect x="818" y="1746.43" width="31" height="69.68" fill="#d57c60"/>
+<text transform="translate(819 1883.11) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="339.75" lengthAdjust="spacingAndGlyphs">Logics-Parsing-v2</text>
+<rect x="895.25" y="1302.24" width="75.5" height="287.62" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="933" y="1284.55" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">72.53</text>
+<text x="933" y="1567.05" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">27</text>
+<rect x="899" y="1795.2" width="31" height="20.91" fill="#70a5cd"/>
+<rect x="936" y="1726.61" width="31" height="89.5" fill="#d57c60"/>
+<text transform="translate(937 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="206.53" lengthAdjust="spacingAndGlyphs">GLM-4.6V</text>
+<rect x="1013.25" y="1307.52" width="75.5" height="282.34" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1051" y="1289.84" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">71.21</text>
+<text x="1051" y="1566.82" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">28</text>
+<rect x="1017" y="1796.38" width="31" height="19.74" fill="#70a5cd"/>
+<rect x="1054" y="1728.01" width="31" height="88.11" fill="#d57c60"/>
+<text transform="translate(1055 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="272.16" lengthAdjust="spacingAndGlyphs">GPT-5.6 Terra</text>
+<rect x="1131.25" y="1308.8" width="75.5" height="281.06" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1169" y="1291.12" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.89</text>
+<text x="1169" y="1566.82" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">29</text>
+<rect x="1135" y="1811.87" width="31" height="4.24" fill="#70a5cd"/>
+<rect x="1172" y="1748.75" width="31" height="67.36" fill="#d57c60"/>
+<text transform="translate(1173 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="231" lengthAdjust="spacingAndGlyphs">Qwen3.5-9B</text>
+<rect x="1249.25" y="1310.64" width="75.5" height="279.22" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1287" y="1292.95" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.43</text>
+<text x="1287" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">30</text>
+<rect x="1253" y="1810.03" width="31" height="6.08" fill="#70a5cd"/>
+<rect x="1290" y="1816.11" width="31" height="15.52" fill="#d57c60"/>
+<text transform="translate(1291 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="291.24" lengthAdjust="spacingAndGlyphs">Gemini-3.1-Pro</text>
+<rect x="1367.25" y="1310.8" width="75.5" height="279.06" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1405" y="1293.11" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.39</text>
+<text x="1405" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">31</text>
+<rect x="1371" y="1791.23" width="31" height="24.88" fill="#70a5cd"/>
+<rect x="1408" y="1699.79" width="31" height="116.32" fill="#d57c60"/>
+<text transform="translate(1409 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="224.86" lengthAdjust="spacingAndGlyphs">DotsMOCR</text>
+<rect x="1485.25" y="1310.88" width="75.5" height="278.98" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1523" y="1293.19" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.37</text>
+<text x="1523" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">32</text>
+<rect x="1489" y="1780.19" width="31" height="35.92" fill="#70a5cd"/>
+<rect x="1526" y="1694.91" width="31" height="121.2" fill="#d57c60"/>
+<text transform="translate(1527 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="210.2" lengthAdjust="spacingAndGlyphs">ABot-OCR</text>
+<rect x="1603.25" y="1311.96" width="75.5" height="277.9" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1641" y="1294.28" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.10</text>
+<text x="1641" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">33</text>
+<rect x="1607" y="1797.15" width="31" height="18.96" fill="#70a5cd"/>
+<rect x="1644" y="1781.71" width="31" height="34.4" fill="#d57c60"/>
+<text transform="translate(1645 1883.11) rotate(-36)" y="14.61" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="195.55" lengthAdjust="spacingAndGlyphs">Kimi K2.6</text>
+<rect x="1721.25" y="1312.08" width="75.5" height="277.78" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1759" y="1294.4" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">70.07</text>
+<text x="1759" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">34</text>
+<rect x="1725" y="1783.31" width="31" height="32.8" fill="#70a5cd"/>
+<rect x="1762" y="1709.63" width="31" height="106.48" fill="#d57c60"/>
+<text transform="translate(1763 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="286.32" lengthAdjust="spacingAndGlyphs">MinerU2.5-Pro</text>
+<rect x="1839.25" y="1313.08" width="75.5" height="276.78" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1877" y="1295.4" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">69.82</text>
+<text x="1877" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">35</text>
+<rect x="1843" y="1808.75" width="31" height="7.36" fill="#70a5cd"/>
+<rect x="1880" y="1736.27" width="31" height="79.84" fill="#d57c60"/>
+<text transform="translate(1881 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="231" lengthAdjust="spacingAndGlyphs">Qwen3.5-4B</text>
+<rect x="1957.25" y="1314.08" width="75.5" height="275.78" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1995" y="1296.4" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">69.57</text>
+<text x="1995" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">36</text>
+<rect x="1961" y="1805.39" width="31" height="10.72" fill="#70a5cd"/>
+<rect x="1998" y="1766.91" width="31" height="49.2" fill="#d57c60"/>
+<text transform="translate(1999 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="253" lengthAdjust="spacingAndGlyphs">Qwen3.5-27B</text>
+<rect x="2075.25" y="1314.76" width="75.5" height="275.1" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2113" y="1297.08" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">69.40</text>
+<text x="2113" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">37</text>
+<rect x="2079" y="1801.55" width="31" height="14.56" fill="#70a5cd"/>
+<rect x="2116" y="1739.95" width="31" height="76.16" fill="#d57c60"/>
+<text transform="translate(2117 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="199.68" lengthAdjust="spacingAndGlyphs">OCRVerse</text>
+<rect x="2193.25" y="1315.72" width="75.5" height="274.14" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2231" y="1298.04" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">69.16</text>
+<text x="2231" y="1566.82" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">38</text>
+<rect x="2197" y="1796.75" width="31" height="19.36" fill="#70a5cd"/>
+<rect x="2234" y="1715.63" width="31" height="100.48" fill="#d57c60"/>
+<text transform="translate(2235 1883.11) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="225.76" lengthAdjust="spacingAndGlyphs">GPT-5.6 Sol</text>
+<rect x="2311.25" y="1316.08" width="75.5" height="273.78" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2349" y="1298.4" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">69.07</text>
+<text x="2349" y="1566.82" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">39</text>
+<rect x="2315" y="1812.83" width="31" height="3.28" fill="#70a5cd"/>
+<rect x="2352" y="1738.43" width="31" height="77.68" fill="#d57c60"/>
+<text transform="translate(2353 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="273.78" lengthAdjust="spacingAndGlyphs">Qwen3-VL-8B</text>
+<rect x="2429.25" y="1318.2" width="75.5" height="271.66" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2467" y="1300.52" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">68.54</text>
+<text x="2467" y="1566.83" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">40</text>
+<rect x="2433" y="1805.95" width="31" height="10.16" fill="#70a5cd"/>
+<rect x="2470" y="1737.63" width="31" height="78.48" fill="#d57c60"/>
+<text transform="translate(2471 1883.11) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="384.96" lengthAdjust="spacingAndGlyphs">Qwen3.8-Flash-Next</text>
+<rect x="2547.25" y="1319.08" width="75.5" height="270.78" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="2585" y="1301.39" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">68.32</text>
+<text x="2585" y="1567.05" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">41</text>
+<rect x="2551" y="1773.23" width="31" height="42.88" fill="#70a5cd"/>
+<rect x="2588" y="1698.27" width="31" height="117.84" fill="#d57c60"/>
+<text transform="translate(2589 1883.11) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="282.03" lengthAdjust="spacingAndGlyphs">YouTu-Parsing</text>
+<rect x="2665.25" y="1321" width="75.5" height="268.86" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="2703" y="1303.32" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.84</text>
+<text x="2703" y="1567.05" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">42</text>
+<rect x="2669" y="1771.1" width="31" height="45.01" fill="#70a5cd"/>
+<rect x="2706" y="1746.09" width="31" height="70.02" fill="#d57c60"/>
+<text transform="translate(2707 1883.11) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="372.71" lengthAdjust="spacingAndGlyphs">MiniCPM-OCR-1.0</text>
+<rect x="16" y="2163.16" width="2768" height="3" fill="#d4e0eb"/>
+<rect x="284" y="2613.16" width="2478" height="2" fill="#96abbe"/>
+<text x="259" y="2628.43" text-anchor="end" fill="#47617a" font-size="43" textLength="21.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="2533.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2548.43" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="2453.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2468.43" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">40</text>
+<rect x="284" y="2373.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2388.43" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">60</text>
+<rect x="284" y="2293.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2308.43" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">80</text>
+<rect x="284" y="2213.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2228.43" text-anchor="end" fill="#47617a" font-size="43" textLength="64.5" lengthAdjust="spacingAndGlyphs">100</text>
+<rect x="284" y="2214.16" width="2" height="400" fill="#99afc2"/>
+<text transform="translate(130 2406.16) rotate(-90)" y="11.04" text-anchor="middle" fill="#102941" font-size="48" font-weight="bold" textLength="138.23" lengthAdjust="spacingAndGlyphs">Avg₃ ↑</text>
+<rect x="284" y="2878.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2891.84" text-anchor="end" fill="#47617a" font-size="39" textLength="41.49" lengthAdjust="spacingAndGlyphs">−5</text>
+<rect x="284" y="2838.16" width="2478" height="3" fill="#7791a9"/>
+<text x="259" y="2852.1" text-anchor="end" fill="#47617a" font-size="39" textLength="19.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="2758.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2772.1" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">10</text>
+<rect x="284" y="2678.16" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="2692.1" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="2663.16" width="2" height="216" fill="#99afc2"/>
+<text transform="translate(130 2767.16) rotate(-90)" y="10.31" text-anchor="middle" fill="#102941" font-size="46" font-weight="bold" textLength="135.89" lengthAdjust="spacingAndGlyphs">Drop ↓</text>
+<rect x="305.25" y="2344.77" width="75.5" height="268.14" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="343" y="2327.08" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.66</text>
+<text x="343" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">43</text>
+<rect x="309" y="2791.32" width="31" height="47.84" fill="#70a5cd"/>
+<rect x="346" y="2713.16" width="31" height="126" fill="#d57c60"/>
+<text transform="translate(347 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="204.06" lengthAdjust="spacingAndGlyphs">MinerU2.5</text>
+<rect x="423.25" y="2345.09" width="75.5" height="267.82" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="461" y="2327.4" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.58</text>
+<text x="461" y="2590.09" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">44</text>
+<rect x="427" y="2809.32" width="31" height="29.84" fill="#70a5cd"/>
+<rect x="464" y="2736.68" width="31" height="102.48" fill="#d57c60"/>
+<text transform="translate(465 2906.16) rotate(-36)" y="10.15" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="343.54" lengthAdjust="spacingAndGlyphs">HunyuanOCR-1.5</text>
+<rect x="541.25" y="2345.41" width="75.5" height="267.5" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="579" y="2327.72" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.50</text>
+<text x="579" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">45</text>
+<rect x="545" y="2829.56" width="31" height="9.6" fill="#70a5cd"/>
+<rect x="582" y="2739.72" width="31" height="99.44" fill="#d57c60"/>
+<text transform="translate(583 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="273.78" lengthAdjust="spacingAndGlyphs">Qwen3-VL-4B</text>
+<rect x="659.25" y="2345.93" width="75.5" height="266.98" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="697" y="2328.23" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.37</text>
+<text x="697" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">46</text>
+<rect x="663" y="2824.04" width="31" height="15.12" fill="#70a5cd"/>
+<rect x="700" y="2783.25" width="31" height="55.91" fill="#d57c60"/>
+<text transform="translate(701 2906.16) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="168.65" lengthAdjust="spacingAndGlyphs">OCRia-1</text>
+<rect x="777.25" y="2346.09" width="75.5" height="266.82" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="815" y="2328.39" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.33</text>
+<text x="815" y="2590.09" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">47</text>
+<rect x="781" y="2798.18" width="31" height="40.97" fill="#70a5cd"/>
+<rect x="818" y="2769.35" width="31" height="69.81" fill="#d57c60"/>
+<text transform="translate(819 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="167.43" lengthAdjust="spacingAndGlyphs">OXR-1.0</text>
+<rect x="895.25" y="2346.85" width="75.5" height="266.06" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="933" y="2329.16" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">67.14</text>
+<text x="933" y="2589.86" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">48</text>
+<rect x="899" y="2815.32" width="31" height="23.84" fill="#70a5cd"/>
+<rect x="936" y="2743" width="31" height="96.16" fill="#d57c60"/>
+<text transform="translate(937 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="350.78" lengthAdjust="spacingAndGlyphs">Qwen3.6-35B-A3B</text>
+<rect x="1013.25" y="2348.01" width="75.5" height="264.9" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1051" y="2330.32" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">66.85</text>
+<text x="1051" y="2589.86" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">49</text>
+<rect x="1017" y="2819.42" width="31" height="19.73" fill="#70a5cd"/>
+<rect x="1054" y="2741.85" width="31" height="97.3" fill="#d57c60"/>
+<text transform="translate(1055 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="437.55" lengthAdjust="spacingAndGlyphs">Qwen3-VL-235B-A22B</text>
+<rect x="1131.25" y="2348.53" width="75.5" height="264.38" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1169" y="2330.84" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">66.72</text>
+<text x="1169" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">50</text>
+<rect x="1135" y="2832.92" width="31" height="6.24" fill="#70a5cd"/>
+<rect x="1172" y="2787.8" width="31" height="51.36" fill="#d57c60"/>
+<text transform="translate(1173 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="394.78" lengthAdjust="spacingAndGlyphs">Qwen3.5-397B-A17B</text>
+<rect x="1249.25" y="2348.57" width="75.5" height="264.34" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1287" y="2330.88" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">66.71</text>
+<text x="1287" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">51</text>
+<rect x="1253" y="2794.98" width="31" height="44.18" fill="#70a5cd"/>
+<rect x="1290" y="2755.62" width="31" height="83.54" fill="#d57c60"/>
+<text transform="translate(1291 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="211.11" lengthAdjust="spacingAndGlyphs">VenusOCR</text>
+<rect x="1367.25" y="2351.77" width="75.5" height="261.14" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1405" y="2334.08" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">65.91</text>
+<text x="1405" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">52</text>
+<rect x="1371" y="2779.67" width="31" height="59.49" fill="#70a5cd"/>
+<rect x="1408" y="2712.14" width="31" height="127.02" fill="#d57c60"/>
+<text transform="translate(1409 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="337.3" lengthAdjust="spacingAndGlyphs">Unlimited-OCR-2</text>
+<rect x="1485.25" y="2352.69" width="75.5" height="260.22" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1523" y="2335" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">65.68</text>
+<text x="1523" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">53</text>
+<rect x="1489" y="2836.28" width="31" height="2.88" fill="#70a5cd"/>
+<rect x="1526" y="2776.68" width="31" height="62.48" fill="#d57c60"/>
+<text transform="translate(1527 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="350.78" lengthAdjust="spacingAndGlyphs">Qwen3.5-35B-A3B</text>
+<rect x="1603.25" y="2352.93" width="75.5" height="259.98" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1641" y="2335.24" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">65.62</text>
+<text x="1641" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">54</text>
+<rect x="1607" y="2817.48" width="31" height="21.68" fill="#70a5cd"/>
+<rect x="1644" y="2751" width="31" height="88.16" fill="#d57c60"/>
+<text transform="translate(1645 2906.16) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="253" lengthAdjust="spacingAndGlyphs">Qwen3.6-27B</text>
+<rect x="1721.25" y="2353.13" width="75.5" height="259.78" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1759" y="2335.44" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">65.57</text>
+<text x="1759" y="2589.64" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">55</text>
+<rect x="1725" y="2820.6" width="31" height="18.56" fill="#70a5cd"/>
+<rect x="1762" y="2732.04" width="31" height="107.12" fill="#d57c60"/>
+<text transform="translate(1763 2906.16) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="265.57" lengthAdjust="spacingAndGlyphs">FireRed-OCR</text>
+<rect x="1839.25" y="2355.77" width="75.5" height="257.14" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1877" y="2338.08" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">64.91</text>
+<text x="1877" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">56</text>
+<rect x="1843" y="2809.24" width="31" height="29.92" fill="#70a5cd"/>
+<rect x="1880" y="2751.24" width="31" height="87.92" fill="#d57c60"/>
+<text transform="translate(1881 2906.16) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="498.65" lengthAdjust="spacingAndGlyphs">MonkeyOCRv2-B-Parsing</text>
+<rect x="1957.25" y="2357.21" width="75.5" height="255.7" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1995" y="2339.52" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">64.55</text>
+<text x="1995" y="2589.64" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">57</text>
+<rect x="1961" y="2790.68" width="31" height="48.48" fill="#70a5cd"/>
+<rect x="1998" y="2708.52" width="31" height="130.64" fill="#d57c60"/>
+<text transform="translate(1999 2906.16) rotate(-36)" y="14.27" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="150.3" lengthAdjust="spacingAndGlyphs">dots.ocr</text>
+<rect x="2075.25" y="2359.05" width="75.5" height="253.86" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2113" y="2341.36" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">64.09</text>
+<text x="2113" y="2589.86" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">58</text>
+<rect x="2079" y="2806.9" width="31" height="32.26" fill="#70a5cd"/>
+<rect x="2116" y="2727.4" width="31" height="111.76" fill="#d57c60"/>
+<text transform="translate(2117 2906.16) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="285.96" lengthAdjust="spacingAndGlyphs">Xiaomi-OCR-0</text>
+<rect x="2193.25" y="2360.29" width="75.5" height="252.62" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2231" y="2342.59" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">63.78</text>
+<text x="2231" y="2589.86" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">59</text>
+<rect x="2197" y="2811.24" width="31" height="27.92" fill="#70a5cd"/>
+<rect x="2234" y="2733.08" width="31" height="106.08" fill="#d57c60"/>
+<text transform="translate(2235 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="271.3" lengthAdjust="spacingAndGlyphs">olmOCR-2-7B</text>
+<rect x="2311.25" y="2360.65" width="75.5" height="252.26" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2349" y="2342.95" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">63.69</text>
+<text x="2349" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">60</text>
+<rect x="2315" y="2785.16" width="31" height="54" fill="#70a5cd"/>
+<rect x="2352" y="2692.44" width="31" height="146.72" fill="#d57c60"/>
+<text transform="translate(2353 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="300.65" lengthAdjust="spacingAndGlyphs">Unlimited-OCR</text>
+<rect x="2429.25" y="2360.69" width="75.5" height="252.22" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2467" y="2342.99" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">63.68</text>
+<text x="2467" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">61</text>
+<rect x="2433" y="2800.65" width="31" height="38.5" fill="#70a5cd"/>
+<rect x="2470" y="2749.93" width="31" height="89.22" fill="#d57c60"/>
+<text transform="translate(2471 2906.16) rotate(-36)" y="10.16" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="430.16" lengthAdjust="spacingAndGlyphs">Granite-Docling-v2-2B</text>
+<rect x="2547.25" y="2362.05" width="75.5" height="250.86" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="2585" y="2344.35" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">63.34</text>
+<text x="2585" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">62</text>
+<rect x="2551" y="2794.44" width="31" height="44.72" fill="#70a5cd"/>
+<rect x="2588" y="2756.44" width="31" height="82.72" fill="#d57c60"/>
+<text transform="translate(2589 2906.16) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="217.53" lengthAdjust="spacingAndGlyphs">GLM-OCR</text>
+<rect x="2665.25" y="2362.81" width="75.5" height="250.1" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2703" y="2345.11" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">63.15</text>
+<text x="2703" y="2589.87" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">63</text>
+<rect x="2669" y="2815.52" width="31" height="23.63" fill="#70a5cd"/>
+<rect x="2706" y="2780.19" width="31" height="58.96" fill="#d57c60"/>
+<text transform="translate(2707 2906.16) rotate(-36)" y="14.53" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="379.18" lengthAdjust="spacingAndGlyphs">Nemotron-3.5-Parse</text>
+<rect x="16" y="3247.26" width="2768" height="3" fill="#d4e0eb"/>
+<rect x="284" y="3697.26" width="2478" height="2" fill="#96abbe"/>
+<text x="259" y="3712.53" text-anchor="end" fill="#47617a" font-size="43" textLength="21.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="3617.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3632.53" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="3537.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3552.53" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">40</text>
+<rect x="284" y="3457.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3472.53" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">60</text>
+<rect x="284" y="3377.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3392.53" text-anchor="end" fill="#47617a" font-size="43" textLength="43" lengthAdjust="spacingAndGlyphs">80</text>
+<rect x="284" y="3297.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3312.53" text-anchor="end" fill="#47617a" font-size="43" textLength="64.5" lengthAdjust="spacingAndGlyphs">100</text>
+<rect x="284" y="3298.26" width="2" height="400" fill="#99afc2"/>
+<text transform="translate(130 3490.26) rotate(-90)" y="11.04" text-anchor="middle" fill="#102941" font-size="48" font-weight="bold" textLength="138.23" lengthAdjust="spacingAndGlyphs">Avg₃ ↑</text>
+<rect x="284" y="3962.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3975.94" text-anchor="end" fill="#47617a" font-size="39" textLength="41.49" lengthAdjust="spacingAndGlyphs">−5</text>
+<rect x="284" y="3922.26" width="2478" height="3" fill="#7791a9"/>
+<text x="259" y="3936.2" text-anchor="end" fill="#47617a" font-size="39" textLength="19.5" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="284" y="3842.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3856.2" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">10</text>
+<rect x="284" y="3762.26" width="2478" height="2" fill="#d3e0eb"/>
+<text x="259" y="3776.2" text-anchor="end" fill="#47617a" font-size="39" textLength="39" lengthAdjust="spacingAndGlyphs">20</text>
+<rect x="284" y="3747.26" width="2" height="216" fill="#99afc2"/>
+<text transform="translate(130 3851.26) rotate(-90)" y="10.31" text-anchor="middle" fill="#102941" font-size="46" font-weight="bold" textLength="135.89" lengthAdjust="spacingAndGlyphs">Drop ↓</text>
+<rect x="305.25" y="3449.67" width="75.5" height="247.34" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="343" y="3431.98" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">62.46</text>
+<text x="343" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">64</text>
+<rect x="309" y="3915.1" width="31" height="8.16" fill="#70a5cd"/>
+<rect x="346" y="3840.7" width="31" height="82.56" fill="#d57c60"/>
+<text transform="translate(347 3990.26) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="231" lengthAdjust="spacingAndGlyphs">Qwen3.5-2B</text>
+<rect x="423.25" y="3451.15" width="75.5" height="245.86" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="461" y="3433.46" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">62.09</text>
+<text x="461" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">65</text>
+<rect x="427" y="3918.78" width="31" height="4.48" fill="#70a5cd"/>
+<rect x="464" y="3825.02" width="31" height="98.24" fill="#d57c60"/>
+<text transform="translate(465 3990.26) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="273.78" lengthAdjust="spacingAndGlyphs">Qwen3-VL-2B</text>
+<rect x="541.25" y="3457.27" width="75.5" height="239.74" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="579" y="3439.58" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">60.56</text>
+<text x="579" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">66</text>
+<rect x="545" y="3890.3" width="31" height="32.96" fill="#70a5cd"/>
+<rect x="582" y="3835.02" width="31" height="88.24" fill="#d57c60"/>
+<text transform="translate(583 3990.26) rotate(-36)" y="10.15" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="273.88" lengthAdjust="spacingAndGlyphs">HunyuanOCR</text>
+<rect x="659.25" y="3466.07" width="75.5" height="230.94" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="697" y="3448.37" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">58.36</text>
+<text x="697" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">67</text>
+<rect x="663" y="3894.46" width="31" height="28.8" fill="#70a5cd"/>
+<rect x="700" y="3796.86" width="31" height="126.4" fill="#d57c60"/>
+<text transform="translate(701 3990.26) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="310.45" lengthAdjust="spacingAndGlyphs">Nanonets-OCR2</text>
+<rect x="777.25" y="3470.83" width="75.5" height="226.18" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="815" y="3453.14" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">57.17</text>
+<text x="815" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">68</text>
+<rect x="781" y="3879.82" width="31" height="43.44" fill="#70a5cd"/>
+<rect x="818" y="3791.58" width="31" height="131.68" fill="#d57c60"/>
+<text transform="translate(819 3990.26) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="303.45" lengthAdjust="spacingAndGlyphs">MiniCPM-V-4.6</text>
+<rect x="895.25" y="3471.43" width="75.5" height="225.58" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="933" y="3453.74" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">57.02</text>
+<text x="933" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">69</text>
+<rect x="899" y="3877.98" width="31" height="45.28" fill="#70a5cd"/>
+<rect x="936" y="3755.42" width="31" height="167.84" fill="#d57c60"/>
+<text transform="translate(937 3990.26) rotate(-36)" y="10.21" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="210.29" lengthAdjust="spacingAndGlyphs">Dolphin-v2</text>
+<rect x="1013.25" y="3475.55" width="75.5" height="221.46" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1051" y="3457.86" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">55.99</text>
+<text x="1051" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">70</text>
+<rect x="1017" y="3911.34" width="31" height="11.92" fill="#70a5cd"/>
+<rect x="1054" y="3820.54" width="31" height="102.72" fill="#d57c60"/>
+<text transform="translate(1055 3990.26) rotate(-36)" y="10.92" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="264" lengthAdjust="spacingAndGlyphs">Qwen3.5-0.8B</text>
+<rect x="1131.25" y="3475.91" width="75.5" height="221.1" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1169" y="3458.22" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">55.90</text>
+<text x="1169" y="3674.19" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">71</text>
+<rect x="1135" y="3885.5" width="31" height="37.76" fill="#70a5cd"/>
+<rect x="1172" y="3801.18" width="31" height="122.08" fill="#d57c60"/>
+<text transform="translate(1173 3990.26) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="234.65" lengthAdjust="spacingAndGlyphs">olmOCR-7B</text>
+<rect x="1249.25" y="3478.03" width="75.5" height="218.98" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1287" y="3460.33" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">55.37</text>
+<text x="1287" y="3674.19" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">72</text>
+<rect x="1253" y="3884.62" width="31" height="38.64" fill="#70a5cd"/>
+<rect x="1290" y="3797.34" width="31" height="125.92" fill="#d57c60"/>
+<text transform="translate(1291 3990.26) rotate(-36)" y="10.15" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="397.63" lengthAdjust="spacingAndGlyphs">MonkeyOCR-pro-3B</text>
+<rect x="1367.25" y="3485.35" width="75.5" height="211.66" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1405" y="3467.65" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">53.54</text>
+<text x="1405" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">73</text>
+<rect x="1371" y="3880.3" width="31" height="42.96" fill="#70a5cd"/>
+<rect x="1408" y="3785.1" width="31" height="138.16" fill="#d57c60"/>
+<text transform="translate(1409 3990.26) rotate(-36)" y="10.15" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="430.63" lengthAdjust="spacingAndGlyphs">MonkeyOCR-pro-1.2B</text>
+<rect x="1485.25" y="3490.15" width="75.5" height="206.86" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="1523" y="3472.45" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">52.34</text>
+<text x="1523" y="3674.19" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">74</text>
+<rect x="1489" y="3860.7" width="31" height="62.56" fill="#70a5cd"/>
+<rect x="1526" y="3795.18" width="31" height="128.08" fill="#d57c60"/>
+<text transform="translate(1527 3990.26) rotate(-36)" y="10.21" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="454.61" lengthAdjust="spacingAndGlyphs">OpenDoc-0.1B (UniRec)</text>
+<rect x="1603.25" y="3495.35" width="75.5" height="201.66" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="1641" y="3477.66" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">51.04</text>
+<text x="1641" y="3673.74" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">75</text>
+<rect x="1607" y="3872.3" width="31" height="50.96" fill="#70a5cd"/>
+<rect x="1644" y="3825.98" width="31" height="97.28" fill="#d57c60"/>
+<text transform="translate(1645 3990.26) rotate(-36)" y="10.94" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="266.47" lengthAdjust="spacingAndGlyphs">Qianfan-OCR</text>
+<rect x="1721.25" y="3496.63" width="75.5" height="200.38" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1759" y="3478.94" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">50.72</text>
+<text x="1759" y="3673.97" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">76</text>
+<rect x="1725" y="3907.82" width="31" height="15.44" fill="#70a5cd"/>
+<rect x="1762" y="3817.34" width="31" height="105.92" fill="#d57c60"/>
+<text transform="translate(1763 3990.26) rotate(-36)" y="14.6" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="254.16" lengthAdjust="spacingAndGlyphs">MiniMax-M3</text>
+<rect x="1839.25" y="3497.59" width="75.5" height="199.42" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1877" y="3479.9" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">50.48</text>
+<text x="1877" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">77</text>
+<rect x="1843" y="3915.98" width="31" height="7.28" fill="#70a5cd"/>
+<rect x="1880" y="3854.54" width="31" height="68.72" fill="#d57c60"/>
+<text transform="translate(1881 3990.26) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="180.9" lengthAdjust="spacingAndGlyphs">Step3-VL</text>
+<rect x="1957.25" y="3499.03" width="75.5" height="197.98" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="1995" y="3481.34" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">50.12</text>
+<text x="1995" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">78</text>
+<rect x="1961" y="3909.58" width="31" height="13.68" fill="#70a5cd"/>
+<rect x="1998" y="3827.18" width="31" height="96.08" fill="#d57c60"/>
+<text transform="translate(1999 3990.26) rotate(-36)" y="10.21" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="592.39" lengthAdjust="spacingAndGlyphs">DeepSeek-V4-Flash-Vision-Exp</text>
+<rect x="2075.25" y="3501.47" width="75.5" height="195.54" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2113" y="3483.78" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">49.51</text>
+<text x="2113" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">79</text>
+<rect x="2079" y="3874.3" width="31" height="48.96" fill="#70a5cd"/>
+<rect x="2116" y="3827.82" width="31" height="95.44" fill="#d57c60"/>
+<text transform="translate(2117 3990.26) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="332.38" lengthAdjust="spacingAndGlyphs">DeepSeek-OCR-2</text>
+<rect x="2193.25" y="3511.59" width="75.5" height="185.42" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2231" y="3493.9" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">46.98</text>
+<text x="2231" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">80</text>
+<rect x="2197" y="3870.86" width="31" height="52.4" fill="#70a5cd"/>
+<rect x="2234" y="3819.1" width="31" height="104.16" fill="#d57c60"/>
+<text transform="translate(2235 3990.26) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="295.73" lengthAdjust="spacingAndGlyphs">DeepSeek-OCR</text>
+<rect x="2311.25" y="3514.47" width="75.5" height="182.54" fill="#83beb2" stroke="#338b7c" stroke-width="2.5"/>
+<text x="2349" y="3496.78" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">46.26</text>
+<text x="2349" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">81</text>
+<rect x="2315" y="3903.82" width="31" height="19.44" fill="#70a5cd"/>
+<rect x="2352" y="3809.5" width="31" height="113.76" fill="#d57c60"/>
+<text transform="translate(2353 3990.26) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="303.45" lengthAdjust="spacingAndGlyphs">MiniCPM-V-4.5</text>
+<rect x="2429.25" y="3531.27" width="75.5" height="165.74" fill="#b498cf" stroke="#8359a7" stroke-width="2.5"/>
+<text x="2467" y="3513.58" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">42.06</text>
+<text x="2467" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">82</text>
+<rect x="2433" y="3880.7" width="31" height="42.56" fill="#70a5cd"/>
+<rect x="2470" y="3843.82" width="31" height="79.44" fill="#d57c60"/>
+<text transform="translate(2471 3990.26) rotate(-36)" y="14.57" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="249.35" lengthAdjust="spacingAndGlyphs">OCRFlux-3B</text>
+<rect x="2547.25" y="3555.35" width="75.5" height="141.66" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="2585" y="3537.65" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">36.04</text>
+<text x="2585" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">83</text>
+<rect x="2551" y="3882.49" width="31" height="40.77" fill="#70a5cd"/>
+<rect x="2588" y="3840.73" width="31" height="82.52" fill="#d57c60"/>
+<text transform="translate(2589 3990.26) rotate(-36)" y="14.58" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="276.25" lengthAdjust="spacingAndGlyphs">OCRia-nano-1</text>
+<rect x="2665.25" y="3581.55" width="75.5" height="115.46" fill="#88afd6" stroke="#4176ac" stroke-width="2.5"/>
+<text x="2703" y="3563.86" text-anchor="middle" fill="#102941" font-size="44" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">29.49</text>
+<text x="2703" y="3673.96" text-anchor="middle" fill="#102941" font-size="36" font-weight="bold" font-family="Arial,Helvetica,sans-serif" textLength="40.04" lengthAdjust="spacingAndGlyphs">84</text>
+<rect x="2669" y="3901.9" width="31" height="21.36" fill="#70a5cd"/>
+<rect x="2706" y="3867.5" width="31" height="55.76" fill="#d57c60"/>
+<text transform="translate(2707 3990.26) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="200.47" lengthAdjust="spacingAndGlyphs">OpenOCR</text>
+<rect x="16" y="4390.45" width="2768" height="3" fill="#d4e0eb"/>
+<text x="40" y="4454.5" fill="#47617a" font-size="42" textLength="1013.5" lengthAdjust="spacingAndGlyphs">Numbers inside bars show overall rank by three-track mean.</text>
+<text x="2760" y="4454.54" text-anchor="end" fill="#47617a" font-size="42" textLength="507.75" lengthAdjust="spacingAndGlyphs">*  Author-reported API results</text>
+</svg>
