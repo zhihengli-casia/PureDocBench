@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench"><img alt="Hugging Face Dataset" src="https://img.shields.io/badge/Dataset-Hugging%20Face-yellow"></a>
-  <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="Interactive leaderboard" src="https://img.shields.io/badge/Leaderboard-58%20models-blue"></a>
+  <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="Interactive leaderboard" src="https://img.shields.io/badge/Leaderboard-60%20models-blue"></a>
   <a href="LICENSE_DATA"><img alt="Data License" src="https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey"></a>
   <a href="LICENSE"><img alt="Code License" src="https://img.shields.io/badge/Code-MIT-green"></a>
 </p>
@@ -28,6 +28,7 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Updates
 
+- **2026-12-13** Added [BlueWolf-Tsuki and BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) to the main leaderboard with author-reported scores on GT 2026-07-28.
 - **2026-11-28**: Released [GT 2026-11-28](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/gt/README.md) and refreshed the review app with **eight source-verified bounding-box corrections across three pages**, reported in [Issue #12](https://github.com/zhihengli-casia/PureDocBench/issues/12). [Before/after coordinates and source verification](docs/gt_corrections/2026-11-28_issue12.json).
 - **2026-10-27**: Updated the main **PaddleOCR-VL-1.6** row with a [DocLayoutV3 pipeline rescore](results/README.md#doclayoutv3-rescore) of 4,425 supplied predictions using HF GT `2026-10-07`: **72.65 / 67.01 / 61.96**, Avg₃ **67.21**. Track components, ten-domain results, exact GT/evaluator revisions and verification records are available. The prediction provider confirmed PP-DocLayoutV3 layout analysis with PaddleOCR-VL-1.6 recognition.
 - **2026-09-26**: Updated the current benchmark results to **58 models**, with all four component metrics and per-domain results for 53 models. Refreshed the overview, construction, model comparison, component, and seven-case figures. [Results files](results/) · [Interactive leaderboard](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html).
@@ -36,11 +37,11 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Main Leaderboard
 
-The current evaluation covers **13 pipeline / multi-stage specialists, 19 end-to-end specialists, and 26 general-purpose VLMs**, including recent releases through September 2026. The table reports Overall on each track and their mean, Avg₃. Model names link to official resources; release months follow each name. **Bold** marks the best result in each column.
+The main leaderboard includes **60 models**. The 58 reference models comprise 13 pipelines, 19 end-to-end specialists and 26 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
 
 <p align="center">
   <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="View Model Rankings" src="https://img.shields.io/badge/View_Model_Rankings-3157d5?style=for-the-badge"></a><br>
-  <sub>All 58 models ranked by Avg₃ by default. Search, filter, or click a metric header to view its ranking.</sub>
+  <sub>All 60 models ranked by Avg₃ by default. Search, filter, or click a metric header to view its ranking.</sub>
 </p>
 
 <table>
@@ -59,7 +60,7 @@ The current evaluation covers **13 pipeline / multi-stage specialists, 19 end-to
     <tr><td><a href="https://github.com/Topdu/OpenOCR/blob/main/docs/opendoc.md">OpenDoc-0.1B (UniRec)</a> (2025-12)</td><td align="right">60.28</td><td align="right">52.46</td><td align="right">44.27</td><td align="right">52.34</td></tr>
     <tr><td><a href="https://huggingface.co/topdu/OpenOCR">OpenOCR</a> (2024-11)</td><td align="right">32.70</td><td align="right">30.03</td><td align="right">25.73</td><td align="right">29.49</td></tr>
     <tr><td><a href="https://huggingface.co/ByteDance/Dolphin-v2">Dolphin-v2</a> (2025-12)</td><td align="right">65.90</td><td align="right">60.24</td><td align="right">44.92</td><td align="right">57.02</td></tr>
-    <tr><td><a href="https://huggingface.co/StarDoc-AI/TeleOCR">TeleOCR</a> (2026-08)</td><td align="right"><strong>87.16</strong></td><td align="right">79.40</td><td align="right">69.08</td><td align="right">78.55</td></tr>
+    <tr><td><a href="https://huggingface.co/StarDoc-AI/TeleOCR">TeleOCR</a> (2026-08)</td><td align="right">87.16</td><td align="right">79.40</td><td align="right">69.08</td><td align="right">78.55</td></tr>
     <tr><th colspan="5" align="left">End-to-end specialists (19)</th></tr>
     <tr><td><a href="https://huggingface.co/ATH-MaaS/OvisOCR2">OvisOCR2</a> (2026-07)</td><td align="right">81.53</td><td align="right">77.29</td><td align="right">66.49</td><td align="right">75.10</td></tr>
     <tr><td><a href="https://huggingface.co/acvlab/ABot-OCR">ABot-OCR</a> (2026-05)</td><td align="right">76.92</td><td align="right">72.43</td><td align="right">61.77</td><td align="right">70.37</td></tr>
@@ -97,7 +98,7 @@ The current evaluation covers **13 pipeline / multi-stage specialists, 19 end-to
     <tr><td><a href="https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct">Qwen3-VL-4B</a> (2025-10)</td><td align="right">72.04</td><td align="right">70.84</td><td align="right">59.61</td><td align="right">67.50</td></tr>
     <tr><td><a href="https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct">Qwen3-VL-2B</a> (2025-10)</td><td align="right">66.37</td><td align="right">65.81</td><td align="right">54.09</td><td align="right">62.09</td></tr>
     <tr><td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp">DeepSeek-V4-Flash-Vision-Exp</a> (2026-08)</td><td align="right">54.69</td><td align="right">52.98</td><td align="right">42.68</td><td align="right">50.12</td></tr>
-    <tr><td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">GLM-5.3-Flash</a> (2026-08)</td><td align="right">83.04</td><td align="right"><strong>81.03</strong></td><td align="right">74.99</td><td align="right"><strong>79.69</strong></td></tr>
+    <tr><td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">GLM-5.3-Flash</a> (2026-08)</td><td align="right">83.04</td><td align="right">81.03</td><td align="right">74.99</td><td align="right">79.69</td></tr>
     <tr><td><a href="https://huggingface.co/openbmb/MiniCPM-V-4.6">MiniCPM-V-4.6</a> (2026-05)</td><td align="right">64.47</td><td align="right">59.04</td><td align="right">48.01</td><td align="right">57.17</td></tr>
     <tr><td><a href="https://huggingface.co/openbmb/MiniCPM-V-4_5">MiniCPM-V-4.5</a> (2025-08)</td><td align="right">51.81</td><td align="right">49.38</td><td align="right">37.59</td><td align="right">46.26</td></tr>
     <tr><td><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.6-flash">Gemini 3.6 Flash</a> (2026-07)</td><td align="right">79.97</td><td align="right">79.11</td><td align="right"><strong>75.73</strong></td><td align="right">78.27</td></tr>
@@ -107,13 +108,16 @@ The current evaluation covers **13 pipeline / multi-stage specialists, 19 end-to
     <tr><td><a href="https://huggingface.co/MiniMaxAI/MiniMax-M3">MiniMax-M3</a> (2026-06)</td><td align="right">55.78</td><td align="right">53.85</td><td align="right">42.54</td><td align="right">50.72</td></tr>
     <tr><td><a href="https://huggingface.co/moonshotai/Kimi-K2.6">Kimi K2.6</a> (2026-04)</td><td align="right">72.32</td><td align="right">69.95</td><td align="right">68.02</td><td align="right">70.10</td></tr>
     <tr><td><a href="https://huggingface.co/stepfun-ai/Step3-VL-10B">Step3-VL</a> (2026-01)</td><td align="right">53.65</td><td align="right">52.74</td><td align="right">45.06</td><td align="right">50.48</td></tr>
+    <tr><th colspan="5" align="left">API systems (2)</th></tr>
+    <tr><td><a href="https://bluewolflabs.ai/docs">BlueWolf-Tsuki</a> (2026-12) · <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c">Author-reported</a></td><td align="right"><strong>89.01</strong></td><td align="right"><strong>82.01</strong></td><td align="right">72.56</td><td align="right"><strong>81.19</strong></td></tr>
+    <tr><td><a href="https://bluewolflabs.ai/docs">BlueWolf-Hoshi</a> (2026-12) · <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c">Author-reported</a></td><td align="right">88.49</td><td align="right">80.44</td><td align="right">70.86</td><td align="right">79.93</td></tr>
   </tbody>
 </table>
 
 
-Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3. Reading order is evaluated separately. [Download track scores](results/leaderboard.csv), [component metrics](results/components.csv), or [per-domain metrics](results/category_components.csv).
+Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3. Reading order is evaluated separately. [Reference track scores](results/leaderboard.csv), [component metrics](results/components.csv), or [per-domain metrics](results/category_components.csv).
 
-The interactive leaderboard defaults to these 58 models. Its community filter retains NaviDC-OCR's author-reported result. Earlier submissions and their source notes remain in [data/](data/README.md).
+Blue Wolf Labs reported full-set scores on **GT 2026-07-28**, including the half used for configuration selection. [Both GT revisions and the evaluation protocol](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) are available. The community filter groups these two submissions with the historical NaviDC-OCR entry. [Sources and archives](data/README.md)
 
 PaddleOCR-VL-1.6 uses the 2026-10-27 rescore of **PP-DocLayoutV3 + PaddleOCR-VL-1.6**, with **72.65 / 67.01 / 61.96** and Avg₃ **67.21**. [Evaluation record](results/README.md#doclayoutv3-rescore) · [Previous table entry](results/archive/paddleocr_vl_1_6_before_rescore_20261027.json).
 

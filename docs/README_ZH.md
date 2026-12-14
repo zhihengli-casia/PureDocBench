@@ -29,9 +29,9 @@ PureDocBench 评测文本、公式、表格和阅读顺序。文档图像由 HTM
 
 ## 模型结果
 
-当前结果覆盖 **13 个多阶段专用模型、19 个端到端专用模型和 26 个通用视觉语言模型**，包括截至 2026 年 9 月的近期发布模型。[完整主表](../README.md#main-leaderboard)展示 Clean、Digital、Real 的 Overall 及三轨均值 Avg₃，并为模型提供官方链接和发布日期。
+[完整主榜](../README.md#main-leaderboard)收录 **60 个模型**，包括原有的 13 个多阶段专用模型、19 个端到端专用模型、26 个通用视觉语言模型，以及 [BlueWolf-Tsuki 和 BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) 两款 API 系统。后两项为作者自报成绩，使用 2026-07-28 版 GT，覆盖全部页面，包含用于选择配置的半数页面。
 
-[交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)支持按模型搜索、类别筛选和各项指标排序，默认展示上述 58 个模型。PaddleOCR-VL-1.6 条目已更新为 [PP-DocLayoutV3 + PaddleOCR-VL-1.6 的重算结果](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html?search=paddleocr-vl-1.6)。社区筛选项保留 NaviDC-OCR 的作者报告结果。[三轨结果](../results/leaderboard.csv)、[组件指标](../results/components.csv)和[领域指标](../results/category_components.csv)均可下载。
+[交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)支持按模型搜索、类别筛选和各项指标排序，默认展示上述 60 个模型。PaddleOCR-VL-1.6 条目已更新为 [PP-DocLayoutV3 + PaddleOCR-VL-1.6 的重算结果](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html?search=paddleocr-vl-1.6)。社区筛选项展示两项 Blue Wolf Labs 提交和 NaviDC-OCR 的历史结果。[三轨结果](../results/leaderboard.csv)、[组件指标](../results/components.csv)和[领域指标](../results/category_components.csv)均可下载。
 
 Overall = [100 × (1 − TextEdit) + FormulaCDM + TableTEDS] / 3；阅读顺序单独评测。历史提交及来源说明保留在 [data/](../data/README.md)。
 

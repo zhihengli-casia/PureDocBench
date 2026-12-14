@@ -2010,5 +2010,97 @@ const leaderboardData = [
       }
     },
     "avg3": "78.41"
+  },
+  {
+    "key": "bluewolf-tsuki",
+    "series": "Blue Wolf Labs",
+    "release_month": "2026-12",
+    "avg3": "81.19",
+    "name": "BlueWolf-Tsuki",
+    "architecture": "API",
+    "params": "7.58B",
+    "url": "https://bluewolflabs.ai/docs",
+    "source": "community",
+    "main_leaderboard": true,
+    "evaluation_kind": "author-reported",
+    "source_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c",
+    "api_version": "tsuki-1",
+    "version_date": "2026-12-08",
+    "gt_revision": "2026-07-28",
+    "evaluator_commit": "f133a71e9e91c3621c7ce8994200a7b394a06eb3",
+    "scorer_commit": "83b9782066e4e837b4cc1d93dd37b685f477b3bf",
+    "reading_order_pages_per_track": 1471,
+    "protocol_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b1d6989ff03e224a078ef79",
+    "submission_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md",
+    "provenance": "Author-reported by Blue Wolf Labs (tsuki-1, GT 2026-07-28). Scores cover all 1,475 pages per track, including the half used for configuration selection and error analysis.",
+    "scores": {
+      "clean": {
+        "overall": "89.01",
+        "text_edit": "0.088",
+        "formula_cdm": "83.91",
+        "table_teds": "91.95",
+        "reading_edit": "0.147"
+      },
+      "digital": {
+        "overall": "82.01",
+        "text_edit": "0.155",
+        "formula_cdm": "77.29",
+        "table_teds": "84.23",
+        "reading_edit": "0.222"
+      },
+      "real": {
+        "overall": "72.56",
+        "text_edit": "0.255",
+        "formula_cdm": "67.31",
+        "table_teds": "75.90",
+        "reading_edit": "0.327"
+      }
+    }
+  },
+  {
+    "key": "bluewolf-hoshi",
+    "series": "Blue Wolf Labs",
+    "release_month": "2026-12",
+    "avg3": "79.93",
+    "name": "BlueWolf-Hoshi",
+    "architecture": "API",
+    "params": "1.47B",
+    "url": "https://bluewolflabs.ai/docs",
+    "source": "community",
+    "main_leaderboard": true,
+    "evaluation_kind": "author-reported",
+    "source_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c",
+    "api_version": "hoshi-1",
+    "version_date": "2026-12-08",
+    "gt_revision": "2026-07-28",
+    "evaluator_commit": "f133a71e9e91c3621c7ce8994200a7b394a06eb3",
+    "scorer_commit": "83b9782066e4e837b4cc1d93dd37b685f477b3bf",
+    "reading_order_pages_per_track": 1471,
+    "protocol_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b1d6989ff03e224a078ef79",
+    "submission_url": "https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md",
+    "provenance": "Author-reported by Blue Wolf Labs (hoshi-1, GT 2026-07-28). Scores cover all 1,475 pages per track, including the half used for configuration selection and error analysis.",
+    "scores": {
+      "clean": {
+        "overall": "88.49",
+        "text_edit": "0.093",
+        "formula_cdm": "83.26",
+        "table_teds": "91.47",
+        "reading_edit": "0.136"
+      },
+      "digital": {
+        "overall": "80.44",
+        "text_edit": "0.174",
+        "formula_cdm": "76.50",
+        "table_teds": "82.28",
+        "reading_edit": "0.219"
+      },
+      "real": {
+        "overall": "70.86",
+        "text_edit": "0.288",
+        "formula_cdm": "67.04",
+        "table_teds": "74.36",
+        "reading_edit": "0.322"
+      }
+    }
   }
 ];

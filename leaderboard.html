@@ -145,6 +145,7 @@
     .pipeline { background: var(--pipeline); }
     .e2e { background: var(--e2e); }
     .vlm { background: var(--vlm); }
+    .api { background: var(--accent-soft); }
     .avg3 { font-weight: 800; background: color-mix(in srgb, var(--accent-soft) 65%, transparent); }
     .notes { margin: 16px 2px 0; color: var(--muted); font-size: 13px; }
     .notes a { color: var(--accent); }
@@ -171,16 +172,18 @@
     <section class="panel" aria-label="Interactive PureDocBench leaderboard">
       <div class="controls">
         <input id="search" type="search" placeholder="Search model or parameter size…" aria-label="Search models">
-        <select id="family" aria-label="Filter by architecture family">
-          <option value="">All architecture families</option>
+        <select id="family" aria-label="Filter by model type">
+          <option value="">All model types</option>
           <option value="Pipeline">Pipeline / Multi-stage</option>
           <option value="End-to-End">End-to-End Specialists</option>
           <option value="General VLM">General VLMs</option>
+          <option value="API">API</option>
         </select>
         <select id="source" aria-label="Filter by result source">
-          <option value="paper">Current results (58)</option>
-          <option value="community">Community results (1)</option>
-          <option value="">All results (59)</option>
+          <option value="main">Main leaderboard (60)</option>
+          <option value="paper">Reference (58)</option>
+          <option value="community">Community (3)</option>
+          <option value="">All (61)</option>
         </select>
         <button class="reset" id="reset" type="button">Reset to Avg₃</button>
       </div>
@@ -194,7 +197,7 @@
             <tr>
               <th rowspan="2" class="track">Rank</th>
               <th rowspan="2" class="left" data-sort-index="0"><button type="button">Model</button></th>
-              <th rowspan="2" class="track">Architecture</th>
+              <th rowspan="2" class="track">Type</th>
               <th rowspan="2" class="track">Params</th>
               <th colspan="5" class="track">Clean</th>
               <th colspan="5" class="track">Digital Degraded</th>
@@ -224,6 +227,7 @@
       </div>
     </section>
 
+    <p class="notes">The main leaderboard includes the 58 reference models and the author-reported BlueWolf-Tsuki and BlueWolf-Hoshi submissions. Both entries use <strong>GT 2026-07-28</strong>. See the authors’ <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b1d6989ff03e224a078ef79">evaluation protocol and provenance</a>.</p>
     <p class="notes"><a href="https://github.com/zhihengli-casia/PureDocBench/tree/main/results">Download current results</a>: 58 evaluated models with complete track and component scores; <a href="results/category_components.csv">per-domain metrics</a> cover 53 models. Current model names link to official resources, with release months in parentheses. The main PaddleOCR-VL-1.6 row uses the <a href="results/README.md#doclayoutv3-rescore">PP-DocLayoutV3 + PaddleOCR-VL-1.6 rescore</a>. Community results retain <a href="https://github.com/caipeng328/NaviDC-OCR#puredocbench">NaviDC-OCR (author-reported)</a>. The prediction provider confirmed the two-stage PP-DocLayoutV3 + PaddleOCR-VL-1.6 configuration; its exact checkpoint revisions and generation settings are awaiting documentation. NaviDC-OCR has unreported Reading Edit scores (—). The current WeVisDoc and OvisOCR2 entries use our supplied evaluation results. Historical community submissions and their original evaluation versions remain in the <a href="https://github.com/zhihengli-casia/PureDocBench/blob/main/data/README.md">source archive</a>.</p>
   </main>
 
@@ -235,7 +239,8 @@
       ...["clean", "digital", "real"].flatMap(track =>
         ["overall", "text_edit", "formula_cdm", "table_teds", "reading_edit"].map(metric =>
           model.scores[track][metric] === null ? null : Number(model.scores[track][metric]))),
-      Number(model.avg3), model.release_month, model.source, model.key, model.evaluation_kind || null, model.source_url || null
+      Number(model.avg3), model.release_month, model.source, model.key, model.evaluation_kind || null, model.source_url || null,
+      model.main_leaderboard === true
     ]);
 
     const metricNames = {
@@ -261,7 +266,7 @@
     }
 
     function familyClass(value) {
-      return value === "Pipeline" ? "pipeline" : value === "End-to-End" ? "e2e" : "vlm";
+      return value === "Pipeline" ? "pipeline" : value === "End-to-End" ? "e2e" : value === "API" ? "api" : "vlm";
     }
 
     function escapeHTML(value) {
@@ -271,7 +276,7 @@
     function selectRows(query, selectedFamily, selectedSource, index, order) {
       return models
         .filter(row => (!selectedFamily || row[1] === selectedFamily) &&
-          (!selectedSource || row[21] === selectedSource) &&
+          (!selectedSource || (selectedSource === "main" ? row[21] === "paper" || row[25] : row[21] === selectedSource)) &&
           (!query || `${row[0]} ${row[2]}`.toLowerCase().includes(query)))
         .sort((a, b) => {
           if (index !== 0) {
@@ -292,7 +297,7 @@
       rows.innerHTML = filtered.map((row, rank) => `
         <tr>
           <td class="rank">${rank + 1}</td>
-          <td class="model"><a href="${escapeHTML(row[3])}" target="_blank" rel="noopener noreferrer" title="Official resource for ${escapeHTML(row[0])}">${escapeHTML(row[0])} ↗</a>${row[20] ? `<span class="release">(${escapeHTML(row[20])})</span>` : ""}${row[23] === "maintainer-rescored" ? `<span class="source"><a href="${escapeHTML(row[24])}" target="_blank" rel="noopener noreferrer">Updated evaluation</a></span>` : row[21] === "community" ? '<span class="source">Community · author-reported</span>' : ""}</td>
+          <td class="model"><a href="${escapeHTML(row[3])}" target="_blank" rel="noopener noreferrer" title="Official resource for ${escapeHTML(row[0])}">${escapeHTML(row[0])} ↗</a>${row[20] ? `<span class="release">(${escapeHTML(row[20])})</span>` : ""}${row[23] === "maintainer-rescored" ? `<span class="source"><a href="${escapeHTML(row[24])}" target="_blank" rel="noopener noreferrer">Updated evaluation</a></span>` : row[23] === "author-reported" && row[24] ? `<span class="source"><a href="${escapeHTML(row[24])}" target="_blank" rel="noopener noreferrer">Author-reported</a></span>` : row[21] === "community" ? '<span class="source">Community · author-reported</span>' : ""}</td>
           <td class="family"><span class="pill ${familyClass(row[1])}">${row[1]}</span></td>
           <td>${row[2]}</td>
           ${row.slice(4, 19).map((value, offset) => `<td>${formatScore(value, offset + 4)}</td>`).join("")}
@@ -303,7 +308,7 @@
         const active = Number(header.dataset.sortIndex) === sortIndex;
         header.setAttribute("aria-sort", active ? (direction === "asc" ? "ascending" : "descending") : "none");
       });
-      status.textContent = `${filtered.length} models · ${source.value === "paper" ? "current results" : source.value === "community" ? "community results" : "current + community results"} · sorted by ${metricNames[sortIndex]} ${direction === "asc" ? "ascending" : "descending"}`;
+      status.textContent = `${filtered.length} models · ${source.value === "main" ? "main leaderboard" : source.value === "paper" ? "reference results" : source.value === "community" ? "community results" : "all results"} · sorted by ${metricNames[sortIndex]} ${direction === "asc" ? "ascending" : "descending"}`;
     }
 
     headers.forEach(header => {
@@ -324,7 +329,7 @@
     reset.addEventListener("click", () => {
       search.value = "";
       family.value = "";
-      source.value = "paper";
+      source.value = "main";
       sortIndex = 19;
       direction = "desc";
       render();
@@ -332,7 +337,7 @@
     function applyInitialFilters() {
       const parameters = new URLSearchParams(globalThis.location?.search || "");
       const selectedSource = parameters.get("source");
-      if (["paper", "community", ""].includes(selectedSource)) source.value = selectedSource;
+      if (["main", "paper", "community", ""].includes(selectedSource)) source.value = selectedSource;
       if (parameters.has("search")) search.value = parameters.get("search");
     }
     applyInitialFilters();

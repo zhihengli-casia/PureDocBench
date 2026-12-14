@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TRACKS = ("clean", "digital", "real")
-GROUPS = {"Pipeline": "Pipeline / multi-stage specialists", "E2E": "End-to-end specialists", "General VLM": "General-purpose VLMs"}
+GROUPS = {"Pipeline": "Pipeline / multi-stage specialists", "E2E": "End-to-end specialists", "General VLM": "General-purpose VLMs", "API": "API systems"}
 
 
 def read_csv(name: str) -> list[dict[str, str]]:
@@ -53,8 +53,12 @@ def load_data() -> list[dict]:
             scores[track]["overall"] = row[track]
         models.append({**model, "params": parameters.get(model["name"]), "source": "paper", "scores": scores, "avg3": row["avg3"]})
     community = json.loads((ROOT / "data/community_results.json").read_text())["entries"]
-    if any(model["key"] in keys for model in community):
-        raise ValueError("A community entry duplicates a current model")
+    for model in community:
+        if model["key"] in keys:
+            raise ValueError(f"Duplicate leaderboard key: {model['key']}")
+        keys.add(model["key"])
+        if model.get("main_leaderboard") and not (model.get("source_url") and model.get("evaluation_kind") and model.get("gt_revision")):
+            raise ValueError(f"Missing provenance for main leaderboard entry: {model['key']}")
     return models + community
 
 
@@ -63,7 +67,7 @@ def format_number(value: str) -> str:
 
 
 def readme_table(models: list[dict]) -> str:
-    current = [model for model in models if model["source"] == "paper"]
+    current = [model for model in models if model["source"] == "paper" or model.get("main_leaderboard")]
     winners = {metric: max(Decimal(model["avg3"] if metric == "avg3" else model["scores"][metric]["overall"]) for model in current) for metric in (*TRACKS, "avg3")}
     lines = ['<table>', '  <thead><tr><th align="left">Model (release)</th><th align="right">Clean ↑</th><th align="right">Digital ↑</th><th align="right">Real ↑</th><th align="right">Avg<sub>3</sub> ↑</th></tr></thead>', '  <tbody>']
     previous_group = None
@@ -79,7 +83,10 @@ def readme_table(models: list[dict]) -> str:
             if Decimal(value) == winners[metric]:
                 display = f"<strong>{display}</strong>"
             cells.append(f'<td align="right">{display}</td>')
-        lines.append(f'    <tr><td><a href="{html.escape(model["url"], quote=True)}">{html.escape(model["name"])}</a> ({model["release_month"]})</td>{"".join(cells)}</tr>')
+        label = f'<a href="{html.escape(model["url"], quote=True)}">{html.escape(model["name"])}</a> ({model["release_month"]})'
+        if model.get("evaluation_kind") == "author-reported":
+            label += f' · <a href="{html.escape(model["source_url"], quote=True)}">Author-reported</a>'
+        lines.append(f'    <tr><td>{label}</td>{"".join(cells)}</tr>')
     return "\n".join(lines + ['  </tbody>', '</table>', ''])
 
 
@@ -98,7 +105,7 @@ def main() -> None:
         destination.write_text(payload)
     if args.readme_table:
         args.readme_table.write_text(readme_table(models))
-    print(f"Validated {len(models)} entries: 58 current results and {len(models) - 58} community entry.")
+    print(f"Validated {len(models)} entries: 58 reference results and {len(models) - 58} community entries.")
 
 
 if __name__ == "__main__":

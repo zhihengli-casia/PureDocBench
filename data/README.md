@@ -1,17 +1,19 @@
 # Leaderboard data and historical submissions
 
-The [current result tables](../results/README.md) cover 58 evaluated models. The interactive leaderboard displays them by default and offers a community-results filter for NaviDC-OCR. Community entries identify author-reported scores or maintainer recomputation of submitted predictions, with their respective provenance.
+The main leaderboard includes the [58 reference models](../results/README.md) and [BlueWolf-Tsuki and BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md). The community filter groups these two author-reported entries with the historical NaviDC-OCR submission.
 
 | File | Role |
 | --- | --- |
-| [leaderboard.js](leaderboard.js) | Generated browser data: 58 current entries and one community entry |
-| [community_results.json](community_results.json) | NaviDC-OCR's author-reported values and source |
+| [leaderboard.js](leaderboard.js) | Generated browser data: 58 reference entries and three community submissions |
+| [community_results.json](community_results.json) | Author-reported scores and sources for Blue Wolf Labs and NaviDC-OCR |
 | [model_parameters.json](model_parameters.json) | Parameter counts retained from the public table or explicitly stated in model names |
 | [archive/leaderboard-2026-09-21.json](archive/leaderboard-2026-09-21.json) | The previous public table's 44 entries, including superseded results |
 | [wevisdoc_results.tsv](wevisdoc_results.tsv) | Original WeVisDoc submission, preserved byte for byte |
 | [archive/wevisdoc-2026-09-21.md](archive/wevisdoc-2026-09-21.md) | Source references and evaluation notes that accompanied that submission |
 
 ## Current and historical values
+
+Blue Wolf Labs reported **81.19** for Tsuki and **79.93** for Hoshi on GT 2026-07-28. These full-set results include the half used for configuration selection and error analysis. The [submission record](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) lists both GT revisions and links to the authors’ methodology. The `main_leaderboard` flag includes these entries in the default ranking while preserving their community provenance.
 
 The current WeVisDoc-2B/4B and OvisOCR2 rows use the supplied evaluation results in `results/`. Their earlier author-reported values remain in the historical files above. The original WeVisDoc TSV contains 66 rows: 10 domains plus `ALL`, three tracks, and five metrics. Its submitted three-run averages have Avg3 values of 73.86 (2B) and 75.54 (4B), while the current evaluation values are 73.69 and 75.57. These are separate result records; the original TSV has not been overwritten or relabeled.
 

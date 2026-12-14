@@ -11,7 +11,7 @@ The current release contains **58 models**: 13 pipeline / multi-stage specialist
 | [categories.json](categories.json) | Domain names and source-page counts |
 | [manifest.json](manifest.json) | Metric definitions, counts and SHA-256 checksums |
 
-The [interactive leaderboard](../leaderboard.html) defaults to these 58 models. Its community view preserves the author-reported NaviDC-OCR result. The main PaddleOCR-VL-1.6 entry uses the rescore below. Current WeVisDoc and OvisOCR2 values come from the supplied evaluation results in these CSV files; earlier external submissions remain in the [historical archive](../data/README.md).
+The [interactive leaderboard](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html) combines these 58 reference models with author-reported results for [BlueWolf-Tsuki and BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md). Its community view includes both submissions and the historical NaviDC-OCR result. The main PaddleOCR-VL-1.6 entry uses the rescore below. Current WeVisDoc and OvisOCR2 values come from the supplied evaluation results in these CSV files; earlier external submissions remain in the [historical archive](../data/README.md).
 
 ## DocLayoutV3 rescore
 

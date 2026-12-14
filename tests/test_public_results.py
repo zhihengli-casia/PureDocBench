@@ -33,8 +33,16 @@ class PublicResultsTests(unittest.TestCase):
 
     def test_current_models_are_unique_and_community_is_separate(self):
         models = BUILDER.load_data()
-        self.assertEqual(len({model["key"] for model in models}), 59)
-        self.assertEqual([model["name"] for model in models if model["source"] == "community"], ["NaviDC-OCR"])
+        self.assertEqual(len({model["key"] for model in models}), 61)
+        community = [m for m in models if m["source"] == "community"]
+        self.assertEqual({m["name"] for m in community}, {"NaviDC-OCR", "BlueWolf-Tsuki", "BlueWolf-Hoshi"})
+        accepted = [m for m in community if m.get("main_leaderboard")]
+        self.assertEqual({m["name"]: m["avg3"] for m in accepted}, {"BlueWolf-Tsuki": "81.19", "BlueWolf-Hoshi": "79.93"})
+        for model in accepted:
+            self.assertEqual(model["evaluation_kind"], "author-reported")
+            self.assertEqual(model["gt_revision"], "2026-07-28")
+            self.assertEqual(set(model["scores"]), set(BUILDER.TRACKS))
+        self.assertIn(BUILDER.readme_table(models), (ROOT / "README.md").read_text())
         self.assertEqual(sum("OpenDoc" in model["name"] for model in models), 1)
         self.assertNotIn("UniRec-0.1B", {model["name"] for model in models})
         self.assertNotIn("PaddleOCR-VL-1.5", {model["name"] for model in models})
