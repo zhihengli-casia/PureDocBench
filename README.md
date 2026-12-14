@@ -36,7 +36,7 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Main Leaderboard
 
-The main leaderboard includes **79 models**. The 77 reference models comprise 15 pipelines, 24 end-to-end specialists and 38 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
+The main leaderboard includes **83 models**. The 81 reference models comprise 16 pipelines, 27 end-to-end specialists and 38 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
 
 <p align="center">
   <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="View Model Rankings" src="https://img.shields.io/badge/View_Model_Rankings-3157d5?style=for-the-badge"></a><br>
@@ -46,8 +46,9 @@ The main leaderboard includes **79 models**. The 77 reference models comprise 15
 <table>
   <thead><tr><th align="left">Model (release)</th><th align="right">Clean ↑</th><th align="right">Digital ↑</th><th align="right">Real ↑</th><th align="right">Avg<sub>3</sub> ↑</th></tr></thead>
   <tbody>
-    <tr><th colspan="5" align="left">Pipeline / multi-stage specialists (15)</th></tr>
+    <tr><th colspan="5" align="left">Pipeline / multi-stage specialists (16)</th></tr>
     <tr><td><a href="https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8">PaddleOCR-VL-1.8</a> (2026-12)</td><td align="right">84.44</td><td align="right">80.90</td><td align="right">75.47</td><td align="right">80.27</td></tr>
+    <tr><td><a href="https://huggingface.co/openbmb/MiniCPM-OCR-1.0">MiniCPM-OCR-1.0</a> (2026-10)</td><td align="right">72.63</td><td align="right">67.00</td><td align="right">63.88</td><td align="right">67.84</td></tr>
     <tr><td><a href="https://huggingface.co/flow3rdown/VenusOCR">VenusOCR</a> (2026-11)</td><td align="right">72.03</td><td align="right">66.51</td><td align="right">61.59</td><td align="right">66.71</td></tr>
     <tr><td><a href="https://www.llamaindex.ai/blog/introducing-ocria-nano-1">OCRia-nano-1</a> (2026-11)</td><td align="right">41.18</td><td align="right">36.08</td><td align="right">30.86</td><td align="right">36.04</td></tr>
     <tr><td><a href="https://huggingface.co/tencent/Youtu-Parsing">YouTu-Parsing</a> (2026-01)</td><td align="right">75.02</td><td align="right">69.66</td><td align="right">60.29</td><td align="right">68.32</td></tr>
@@ -62,10 +63,13 @@ The main leaderboard includes **79 models**. The 77 reference models comprise 15
     <tr><td><a href="https://huggingface.co/topdu/OpenOCR">OpenOCR</a> (2024-11)</td><td align="right">32.70</td><td align="right">30.03</td><td align="right">25.73</td><td align="right">29.49</td></tr>
     <tr><td><a href="https://huggingface.co/ByteDance/Dolphin-v2">Dolphin-v2</a> (2025-12)</td><td align="right">65.90</td><td align="right">60.24</td><td align="right">44.92</td><td align="right">57.02</td></tr>
     <tr><td><a href="https://huggingface.co/StarDoc-AI/TeleOCR">TeleOCR</a> (2026-08)</td><td align="right">87.16</td><td align="right">79.40</td><td align="right">69.08</td><td align="right">78.55</td></tr>
-    <tr><th colspan="5" align="left">End-to-end specialists (24)</th></tr>
+    <tr><th colspan="5" align="left">End-to-end specialists (27)</th></tr>
+    <tr><td><a href="https://huggingface.co/ATH-MaaS/OvisOCR3">OvisOCR3</a> (2026-10)</td><td align="right">87.54</td><td align="right">85.07</td><td align="right">79.81</td><td align="right">84.14</td></tr>
+    <tr><td><a href="https://huggingface.co/Logics-MLLM/Logics-Parsing-V3">Logics-Parsing-V3</a> (2026-09)</td><td align="right">82.75</td><td align="right">80.84</td><td align="right">68.89</td><td align="right">77.49</td></tr>
     <tr><td><a href="https://huggingface.co/lightonai/LightOnOCR-3-4B">LightOnOCR-3-4B</a> (2026-10)</td><td align="right">78.29</td><td align="right">75.80</td><td align="right">71.83</td><td align="right">75.31</td></tr>
     <tr><td><a href="https://huggingface.co/llamaindex/OCRia-1">OCRia-1</a> (2026-11)</td><td align="right">70.33</td><td align="right">68.44</td><td align="right">63.34</td><td align="right">67.37</td></tr>
     <tr><td><a href="https://huggingface.co/baidu/Unlimited-OCR-2">Unlimited-OCR-2</a> (2026-10)</td><td align="right">73.68</td><td align="right">66.24</td><td align="right">57.80</td><td align="right">65.91</td></tr>
+    <tr><td><a href="https://huggingface.co/xiaomi-research/Xiaomi-OCR-0">Xiaomi-OCR-0</a> (2026-09)</td><td align="right">70.09</td><td align="right">66.06</td><td align="right">56.13</td><td align="right">64.09</td></tr>
     <tr><td><a href="https://huggingface.co/ibm-granite/granite-docling-v2-2b">Granite-Docling-v2-2B</a> (2026-11)</td><td align="right">69.01</td><td align="right">64.19</td><td align="right">57.85</td><td align="right">63.68</td></tr>
     <tr><td><a href="https://huggingface.co/nvidia/Nemotron-3.5-Parse">Nemotron-3.5-Parse</a> (2026-10)</td><td align="right">66.59</td><td align="right">63.63</td><td align="right">59.22</td><td align="right">63.15</td></tr>
     <tr><td><a href="https://huggingface.co/ATH-MaaS/OvisOCR2">OvisOCR2</a> (2026-07)</td><td align="right">81.53</td><td align="right">77.29</td><td align="right">66.49</td><td align="right">75.10</td></tr>
