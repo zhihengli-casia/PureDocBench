@@ -144,10 +144,10 @@ Blue Wolf Labs reported full-set scores on **GT 2026-07-28**, including the half
 
 ### Accuracy and robustness
 
-The accuracy and component figures retain the earlier release snapshot. Three-track mean scores and losses from Clean show how model accuracy changes across Digital and Real inputs. Negative losses indicate gains.
+Three-track mean scores and losses from Clean show how model accuracy changes across Digital and Real inputs. Negative losses indicate gains.
 
 <p align="center">
-  <a href="assets/figures/model_rankings.png"><img src="assets/figures/model_rankings.png" alt="Accuracy and robustness of 58 models across three architecture groups" width="100%"></a>
+  <a href="assets/figures/model_rankings.svg"><img src="assets/figures/model_rankings.svg" alt="Accuracy and robustness of 84 models ranked by three-track mean" width="100%"></a>
 </p>
 
 ### Component profiles
@@ -155,7 +155,7 @@ The accuracy and component figures retain the earlier release snapshot. Three-tr
 The component comparison averages each metric over the three tracks. Text and Reading use 100 × (1 − Edit), Formula uses CDM, and Table uses TEDS; higher scores indicate better performance. Different models lead different components.
 
 <p align="center">
-  <a href="assets/figures/component_profiles.png"><img src="assets/figures/component_profiles.png" alt="Text, formula, table, and reading-order profiles for 58 models" width="100%"></a>
+  <a href="assets/figures/component_profiles.svg"><img src="assets/figures/component_profiles.svg" alt="Text, formula, table, and reading-order profiles for 84 models" width="100%"></a>
 </p>
 
 ## Data Construction
