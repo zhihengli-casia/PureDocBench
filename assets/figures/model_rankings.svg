@@ -75,7 +75,7 @@ SOFTWARE.
 <rect x="1003.79" y="44" width="48" height="48" fill="#83beb2" stroke="#338b7c" stroke-width="2"/>
 <text x="1070.79" y="84.98" fill="#102941" font-size="50" textLength="280.93" lengthAdjust="spacingAndGlyphs">General VLM</text>
 <rect x="1465.73" y="44" width="48" height="48" fill="#e8bb62" stroke="#a87015" stroke-width="2"/>
-<text x="1532.73" y="85.36" fill="#102941" font-size="50" textLength="105.57" lengthAdjust="spacingAndGlyphs">API*</text>
+<text x="1532.73" y="85.36" fill="#102941" font-size="50" textLength="135.99" lengthAdjust="spacingAndGlyphs">Other*</text>
 <text x="1755" y="79.65" fill="#102941" font-size="52" font-weight="bold" textLength="114.61" lengthAdjust="spacingAndGlyphs">Drop</text>
 <rect x="1906" y="35" width="2" height="65" fill="#d3b5a6"/>
 <rect x="1944" y="43" width="49" height="50" fill="#70a5cd"/>
@@ -856,6 +856,6 @@ SOFTWARE.
 <text transform="translate(2707 3990.26) rotate(-36)" y="10.19" text-anchor="end" fill="#102941" font-size="44" font-weight="bold" textLength="200.47" lengthAdjust="spacingAndGlyphs">OpenOCR</text>
 <rect x="16" y="4390.45" width="2768" height="3" fill="#d4e0eb"/>
 <text x="40" y="4454.5" fill="#47617a" font-size="42" textLength="1013.5" lengthAdjust="spacingAndGlyphs">Numbers inside bars show overall rank by three-track mean.</text>
-<text x="2760" y="4454.54" text-anchor="end" fill="#47617a" font-size="42" textLength="507.75" lengthAdjust="spacingAndGlyphs">*  Author-reported API results</text>
+<text x="2760" y="4454.54" text-anchor="end" fill="#47617a" font-size="42" textLength="1020" lengthAdjust="spacingAndGlyphs">*  Author-reported results for Tsuki (API) and Hoshi (Open Weights)</text>
 </g>
 </svg>

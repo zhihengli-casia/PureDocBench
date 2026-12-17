@@ -36,7 +36,7 @@ PureDocBench evaluates text, formulas, tables, and reading order across matched 
 
 ## Main Leaderboard
 
-The main leaderboard includes **84 models**. The 82 reference models comprise 17 pipelines, 27 end-to-end specialists and 38 general-purpose VLMs. Two additional API systems have author-reported results. The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
+The main leaderboard includes **84 models**. The 82 reference models comprise 17 pipelines, 27 end-to-end specialists and 38 general-purpose VLMs. Blue Wolf Labs reported results for Tsuki (API) and Hoshi (Open Weights). The table shows Overall on each track and their mean, Avg₃. **Bold** marks the best result in each column.
 
 <p align="center">
   <a href="https://zhihengli-casia.github.io/PureDocBench/leaderboard.html"><img alt="View Model Rankings" src="https://img.shields.io/badge/View_Model_Rankings-3157d5?style=for-the-badge"></a><br>
@@ -131,9 +131,10 @@ The main leaderboard includes **84 models**. The 82 reference models comprise 17
     <tr><td><a href="https://huggingface.co/MiniMaxAI/MiniMax-M3">MiniMax-M3</a> (2026-06)</td><td align="right">55.78</td><td align="right">53.85</td><td align="right">42.54</td><td align="right">50.72</td></tr>
     <tr><td><a href="https://huggingface.co/moonshotai/Kimi-K2.6">Kimi K2.6</a> (2026-04)</td><td align="right">72.32</td><td align="right">69.95</td><td align="right">68.02</td><td align="right">70.10</td></tr>
     <tr><td><a href="https://huggingface.co/stepfun-ai/Step3-VL-10B">Step3-VL</a> (2026-01)</td><td align="right">53.65</td><td align="right">52.74</td><td align="right">45.06</td><td align="right">50.48</td></tr>
-    <tr><th colspan="5" align="left">API systems (2)</th></tr>
+    <tr><th colspan="5" align="left">API (1)</th></tr>
     <tr><td><a href="https://bluewolflabs.ai/docs">BlueWolf-Tsuki</a> (2026-12) · <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c">Author-reported</a></td><td align="right"><strong>89.01</strong></td><td align="right">82.01</td><td align="right">72.56</td><td align="right">81.19</td></tr>
-    <tr><td><a href="https://bluewolflabs.ai/docs">BlueWolf-Hoshi</a> (2026-12) · <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c">Author-reported</a></td><td align="right">88.49</td><td align="right">80.44</td><td align="right">70.86</td><td align="right">79.93</td></tr>
+    <tr><th colspan="5" align="left">Open Weights (1)</th></tr>
+    <tr><td><a href="https://huggingface.co/BlueWolfLabs/hoshi">BlueWolf-Hoshi</a> (2026-12) · <a href="https://github.com/BlueWolfLabs/hoshi">Code</a> · <a href="https://huggingface.co/datasets/zhihengli-casia/puredocbench/discussions/1#6b19647734a2975aed57431c">Author-reported</a></td><td align="right">88.49</td><td align="right">80.44</td><td align="right">70.86</td><td align="right">79.93</td></tr>
   </tbody>
 </table>
 

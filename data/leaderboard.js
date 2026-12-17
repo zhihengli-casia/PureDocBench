@@ -2063,9 +2063,9 @@ const leaderboardData = [
     "release_month": "2026-12",
     "avg3": "79.93",
     "name": "BlueWolf-Hoshi",
-    "architecture": "API",
+    "architecture": "Open Weights",
     "params": "1.47B",
-    "url": "https://bluewolflabs.ai/docs",
+    "url": "https://huggingface.co/BlueWolfLabs/hoshi",
     "source": "community",
     "main_leaderboard": true,
     "evaluation_kind": "author-reported",
@@ -2101,6 +2101,7 @@ const leaderboardData = [
         "table_teds": "74.36",
         "reading_edit": "0.322"
       }
-    }
+    },
+    "code_url": "https://github.com/BlueWolfLabs/hoshi"
   }
 ];

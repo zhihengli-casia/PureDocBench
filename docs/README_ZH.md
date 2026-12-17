@@ -29,7 +29,7 @@ PureDocBench 评测文本、公式、表格和阅读顺序。文档图像由 HTM
 
 ## 模型结果
 
-[完整主榜](../README.md#main-leaderboard)收录 **84 个模型**，包括 17 个多阶段专用模型、27 个端到端专用模型、38 个通用视觉语言模型，以及 [BlueWolf-Tsuki 和 BlueWolf-Hoshi](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md) 两款 API 系统。后两项为作者自报成绩，使用 2026-07-28 版 GT，覆盖全部页面，包含用于选择配置的半数页面。
+[完整主榜](../README.md#main-leaderboard)收录 **84 个模型**，包括 17 个多阶段专用模型、27 个端到端专用模型、38 个通用视觉语言模型，以及 [BlueWolf-Tsuki](https://bluewolflabs.ai/docs)（API）和 [BlueWolf-Hoshi](https://huggingface.co/BlueWolfLabs/hoshi)（开放权重，[代码](https://github.com/BlueWolfLabs/hoshi)）。[后两项成绩](https://huggingface.co/datasets/zhihengli-casia/puredocbench/blob/main/leaderboard/submissions/bluewolf/README.md)由作者自报，使用 2026-07-28 版 GT，覆盖全部页面，包含用于选择配置的半数页面。
 
 [交互榜单](https://zhihengli-casia.github.io/PureDocBench/leaderboard.html)支持按模型搜索、类别筛选和各项指标排序。社区筛选项展示两项 Blue Wolf Labs 提交和 NaviDC-OCR 的历史结果。[三轨结果](../results/leaderboard.csv)、[组件指标](../results/components.csv)和[领域指标](../results/category_components.csv)均可下载。
 

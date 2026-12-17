@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TRACKS = ("clean", "digital", "real")
-GROUPS = {"Pipeline": "Pipeline / multi-stage specialists", "E2E": "End-to-end specialists", "General VLM": "General-purpose VLMs", "API": "API systems"}
+GROUPS = {"Pipeline": "Pipeline / multi-stage specialists", "E2E": "End-to-end specialists", "General VLM": "General-purpose VLMs", "API": "API", "Open Weights": "Open Weights"}
 
 
 def read_csv(name: str) -> list[dict[str, str]]:
@@ -84,6 +84,8 @@ def readme_table(models: list[dict]) -> str:
                 display = f"<strong>{display}</strong>"
             cells.append(f'<td align="right">{display}</td>')
         label = f'<a href="{html.escape(model["url"], quote=True)}">{html.escape(model["name"])}</a> ({model["release_month"]})'
+        if model.get("code_url"):
+            label += f' · <a href="{html.escape(model["code_url"], quote=True)}">Code</a>'
         if model.get("evaluation_kind") == "author-reported":
             label += f' · <a href="{html.escape(model["source_url"], quote=True)}">Author-reported</a>'
         lines.append(f'    <tr><td>{label}</td>{"".join(cells)}</tr>')
